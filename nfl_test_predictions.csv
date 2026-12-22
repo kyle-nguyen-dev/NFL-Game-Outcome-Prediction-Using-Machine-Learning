@@ -1,0 +1,1421 @@
+schedule_date,team_home,team_away,home_spread_edge,home_win_probability,predicted_winner,score_home,score_away
+9/9/2021,Tampa Bay Buccaneers,Dallas Cowboys,7.5,0.7237792463550343,Tampa Bay Buccaneers,31,29
+9/12/2021,Atlanta Falcons,Philadelphia Eagles,3.5,0.6141019177165971,Atlanta Falcons,6,32
+9/12/2021,Buffalo Bills,Pittsburgh Steelers,6.5,0.699709025401804,Buffalo Bills,16,23
+9/12/2021,Carolina Panthers,New York Jets,5.0,0.6610853407518867,Carolina Panthers,19,14
+9/12/2021,Cincinnati Bengals,Minnesota Vikings,-3.0,0.40966779966006295,Minnesota Vikings,27,24
+9/12/2021,Detroit Lions,San Francisco 49ers,-7.5,0.2823100765042987,San Francisco 49ers,33,41
+9/12/2021,Houston Texans,Jacksonville Jaguars,-3.0,0.41257917857387383,Jacksonville Jaguars,37,21
+9/12/2021,Indianapolis Colts,Seattle Seahawks,-2.5,0.4247714262174778,Seattle Seahawks,16,28
+9/12/2021,Kansas City Chiefs,Cleveland Browns,6.0,0.6827872817325222,Kansas City Chiefs,33,29
+9/12/2021,Los Angeles Rams,Chicago Bears,7.5,0.7285616264534174,Los Angeles Rams,34,14
+9/12/2021,New England Patriots,Miami Dolphins,2.5,0.5863585985317831,New England Patriots,16,17
+9/12/2021,New Orleans Saints,Green Bay Packers,-4.0,0.2884928898303274,Green Bay Packers,38,3
+9/12/2021,New York Giants,Denver Broncos,-2.5,0.42981619467938137,Denver Broncos,13,27
+9/12/2021,Tennessee Titans,Arizona Cardinals,3.0,0.5959749115230222,Tennessee Titans,13,38
+9/12/2021,Washington Football Team,Los Angeles Chargers,-1.0,0.4755317238697578,Los Angeles Chargers,16,20
+9/13/2021,Las Vegas Raiders,Baltimore Ravens,-4.5,0.3618905702279508,Baltimore Ravens,33,27
+9/16/2021,Washington Football Team,New York Giants,3.0,0.6097574461028186,Washington Football Team,30,29
+9/19/2021,Arizona Cardinals,Minnesota Vikings,4.0,0.6403347619502113,Arizona Cardinals,34,33
+9/19/2021,Baltimore Ravens,Kansas City Chiefs,-4.0,0.36850633821466716,Kansas City Chiefs,36,35
+9/19/2021,Carolina Panthers,New Orleans Saints,-3.5,0.3830522513592912,New Orleans Saints,26,7
+9/19/2021,Chicago Bears,Cincinnati Bengals,3.0,0.5900918762547301,Chicago Bears,20,17
+9/19/2021,Cleveland Browns,Houston Texans,12.5,0.8282403703596007,Cleveland Browns,31,21
+9/19/2021,Indianapolis Colts,Los Angeles Rams,-4.0,0.36433161872224923,Los Angeles Rams,24,27
+9/19/2021,Jacksonville Jaguars,Denver Broncos,-6.0,0.30981823586977925,Denver Broncos,13,23
+9/19/2021,Los Angeles Chargers,Dallas Cowboys,3.0,0.59626429487476,Los Angeles Chargers,17,20
+9/19/2021,Miami Dolphins,Buffalo Bills,-3.0,0.41387288663799204,Buffalo Bills,0,35
+9/19/2021,New York Jets,New England Patriots,-5.5,0.3378065057225754,New England Patriots,6,25
+9/19/2021,Philadelphia Eagles,San Francisco 49ers,-3.5,0.40178764538634015,San Francisco 49ers,11,17
+9/19/2021,Pittsburgh Steelers,Las Vegas Raiders,6.0,0.6874880037986526,Pittsburgh Steelers,17,26
+9/19/2021,Seattle Seahawks,Tennessee Titans,5.5,0.684953872131553,Seattle Seahawks,30,33
+9/19/2021,Tampa Bay Buccaneers,Atlanta Falcons,12.5,0.8400593818254164,Tampa Bay Buccaneers,48,25
+9/20/2021,Green Bay Packers,Detroit Lions,10.5,0.7864029277745791,Green Bay Packers,35,17
+9/23/2021,Houston Texans,Carolina Panthers,-8.0,0.26808919633828876,Carolina Panthers,9,24
+9/26/2021,Buffalo Bills,Washington Football Team,7.0,0.7217025800403564,Buffalo Bills,43,21
+9/26/2021,Cleveland Browns,Chicago Bears,7.5,0.7330620228400309,Cleveland Browns,26,6
+9/26/2021,Denver Broncos,New York Jets,10.0,0.7969398341384145,Denver Broncos,26,0
+9/26/2021,Detroit Lions,Baltimore Ravens,-7.5,0.2746641945942176,Baltimore Ravens,17,19
+9/26/2021,Jacksonville Jaguars,Arizona Cardinals,-8.0,0.25565434805198023,Arizona Cardinals,19,31
+9/26/2021,Kansas City Chiefs,Los Angeles Chargers,7.0,0.7089548756718582,Kansas City Chiefs,24,30
+9/26/2021,Las Vegas Raiders,Miami Dolphins,3.5,0.6286333435971752,Las Vegas Raiders,31,28
+9/26/2021,Los Angeles Rams,Tampa Bay Buccaneers,-1.0,0.46623447899870446,Tampa Bay Buccaneers,34,24
+9/26/2021,Minnesota Vikings,Seattle Seahawks,-2.0,0.43269095938171553,Seattle Seahawks,30,17
+9/26/2021,New England Patriots,New Orleans Saints,3.0,0.6032683445516481,New England Patriots,13,28
+9/26/2021,New York Giants,Atlanta Falcons,2.5,0.5921519963731173,New York Giants,14,17
+9/26/2021,Pittsburgh Steelers,Cincinnati Bengals,2.5,0.5877238430100681,Pittsburgh Steelers,10,24
+9/26/2021,San Francisco 49ers,Green Bay Packers,3.0,0.6046837325248786,San Francisco 49ers,28,30
+9/26/2021,Tennessee Titans,Indianapolis Colts,5.0,0.6577172325082801,Tennessee Titans,25,16
+9/27/2021,Dallas Cowboys,Philadelphia Eagles,3.5,0.6067698003080035,Dallas Cowboys,41,21
+9/30/2021,Cincinnati Bengals,Jacksonville Jaguars,7.5,0.7347454926877293,Cincinnati Bengals,24,21
+10/3/2021,Atlanta Falcons,Washington Football Team,-2.0,0.43792669460053923,Washington Football Team,30,34
+10/3/2021,Buffalo Bills,Houston Texans,19.0,0.9232137024919285,Buffalo Bills,40,0
+10/3/2021,Chicago Bears,Detroit Lions,3.0,0.6029343168804365,Chicago Bears,24,14
+10/3/2021,Dallas Cowboys,Carolina Panthers,4.5,0.6384560087110361,Dallas Cowboys,36,28
+10/3/2021,Denver Broncos,Baltimore Ravens,1.0,0.5489597656075603,Denver Broncos,7,23
+10/3/2021,Green Bay Packers,Pittsburgh Steelers,6.0,0.6890353456971298,Green Bay Packers,27,17
+10/3/2021,Los Angeles Rams,Arizona Cardinals,4.0,0.6236793961958873,Los Angeles Rams,20,37
+10/3/2021,Miami Dolphins,Indianapolis Colts,2.5,0.5868868050495738,Miami Dolphins,17,27
+10/3/2021,Minnesota Vikings,Cleveland Browns,-1.0,0.46639936619577177,Cleveland Browns,7,14
+10/3/2021,New England Patriots,Tampa Bay Buccaneers,-6.5,0.30510630364066915,Tampa Bay Buccaneers,17,19
+10/3/2021,New Orleans Saints,New York Giants,7.0,0.7241123069767231,New Orleans Saints,21,27
+10/3/2021,New York Jets,Tennessee Titans,-6.0,0.3184248499500881,Tennessee Titans,27,24
+10/3/2021,Philadelphia Eagles,Kansas City Chiefs,-7.0,0.290329463544577,Kansas City Chiefs,30,42
+10/3/2021,San Francisco 49ers,Seattle Seahawks,2.5,0.5829785597661896,San Francisco 49ers,21,28
+10/4/2021,Los Angeles Chargers,Las Vegas Raiders,3.0,0.594348173252792,Los Angeles Chargers,28,14
+10/7/2021,Seattle Seahawks,Los Angeles Rams,-2.5,0.419144584737838,Los Angeles Rams,17,26
+10/10/2021,Arizona Cardinals,San Francisco 49ers,6.0,0.6918396120962915,Arizona Cardinals,17,10
+10/10/2021,Atlanta Falcons,New York Jets,3.0,0.5010180089437438,Atlanta Falcons,27,20
+10/10/2021,Carolina Panthers,Philadelphia Eagles,2.5,0.5906910957602225,Carolina Panthers,18,21
+10/10/2021,Cincinnati Bengals,Green Bay Packers,-2.0,0.44217600119327133,Green Bay Packers,22,25
+10/10/2021,Dallas Cowboys,New York Giants,7.0,0.7146387060762581,Dallas Cowboys,44,20
+10/10/2021,Houston Texans,New England Patriots,-8.0,0.26936843413759964,New England Patriots,22,25
+10/10/2021,Jacksonville Jaguars,Tennessee Titans,-4.5,0.3606862372979991,Tennessee Titans,19,37
+10/10/2021,Kansas City Chiefs,Buffalo Bills,3.0,0.5814670156317404,Kansas City Chiefs,20,38
+10/10/2021,Las Vegas Raiders,Chicago Bears,5.5,0.677796915251671,Las Vegas Raiders,9,20
+10/10/2021,Los Angeles Chargers,Cleveland Browns,2.5,0.5829678728382516,Los Angeles Chargers,47,42
+10/10/2021,Minnesota Vikings,Detroit Lions,10.0,0.7876561755785089,Minnesota Vikings,19,17
+10/10/2021,Pittsburgh Steelers,Denver Broncos,-1.5,0.45598779845979875,Denver Broncos,27,19
+10/10/2021,Tampa Bay Buccaneers,Miami Dolphins,11.0,0.8109339876162569,Tampa Bay Buccaneers,45,17
+10/10/2021,Washington Football Team,New Orleans Saints,-2.5,0.42336412925590156,New Orleans Saints,22,33
+10/11/2021,Baltimore Ravens,Indianapolis Colts,7.5,0.7301222535597378,Baltimore Ravens,31,25
+10/14/2021,Philadelphia Eagles,Tampa Bay Buccaneers,-7.0,0.28603153040590573,Tampa Bay Buccaneers,22,28
+10/17/2021,Baltimore Ravens,Los Angeles Chargers,3.0,0.5958909068601104,Baltimore Ravens,34,6
+10/17/2021,Carolina Panthers,Minnesota Vikings,-2.5,0.42992396529917415,Minnesota Vikings,28,34
+10/17/2021,Chicago Bears,Green Bay Packers,-5.5,0.3372086896709055,Green Bay Packers,14,24
+10/17/2021,Cleveland Browns,Arizona Cardinals,3.0,0.5956854613986228,Cleveland Browns,14,37
+10/17/2021,Denver Broncos,Las Vegas Raiders,5.0,0.6639360171200022,Denver Broncos,24,34
+10/17/2021,Detroit Lions,Cincinnati Bengals,-3.5,0.3904264095884989,Cincinnati Bengals,11,34
+10/17/2021,Indianapolis Colts,Houston Texans,11.5,0.8191200804190314,Indianapolis Colts,31,3
+10/17/2021,Jacksonville Jaguars,Miami Dolphins,-1.5,0.36142136775323025,Miami Dolphins,23,20
+10/17/2021,New England Patriots,Dallas Cowboys,-3.5,0.38765102314480154,Dallas Cowboys,29,35
+10/17/2021,New York Giants,Los Angeles Rams,-7.5,0.27533372919138344,Los Angeles Rams,11,38
+10/17/2021,Pittsburgh Steelers,Seattle Seahawks,5.5,0.6754622285790574,Pittsburgh Steelers,23,20
+10/17/2021,Washington Football Team,Kansas City Chiefs,-6.5,0.30121517051697183,Kansas City Chiefs,13,31
+10/18/2021,Tennessee Titans,Buffalo Bills,-6.0,0.30783332088660414,Buffalo Bills,34,31
+10/21/2021,Cleveland Browns,Denver Broncos,2.0,0.5754868097943039,Cleveland Browns,17,14
+10/24/2021,Arizona Cardinals,Houston Texans,20.0,0.9332894651622423,Arizona Cardinals,31,5
+10/24/2021,Baltimore Ravens,Cincinnati Bengals,6.5,0.7033252091889216,Baltimore Ravens,17,41
+10/24/2021,Green Bay Packers,Washington Football Team,8.5,0.7577912828695939,Green Bay Packers,24,10
+10/24/2021,Las Vegas Raiders,Philadelphia Eagles,1.0,0.5403916543313816,Las Vegas Raiders,33,22
+10/24/2021,Los Angeles Rams,Detroit Lions,16.0,0.8896411955134764,Los Angeles Rams,28,19
+10/24/2021,Miami Dolphins,Atlanta Falcons,-1.5,0.45359552585574464,Atlanta Falcons,28,30
+10/24/2021,New England Patriots,New York Jets,7.0,0.7217387923283143,New England Patriots,54,13
+10/24/2021,New York Giants,Carolina Panthers,-3.0,0.4074264750599755,Carolina Panthers,25,3
+10/24/2021,San Francisco 49ers,Indianapolis Colts,3.5,0.6174298764449868,San Francisco 49ers,18,30
+10/24/2021,Tampa Bay Buccaneers,Chicago Bears,12.0,0.8287612484353317,Tampa Bay Buccaneers,38,3
+10/24/2021,Tennessee Titans,Kansas City Chiefs,-4.0,0.37333506215156237,Kansas City Chiefs,27,3
+10/25/2021,Seattle Seahawks,New Orleans Saints,-6.0,0.320712066576008,New Orleans Saints,10,13
+10/28/2021,Arizona Cardinals,Green Bay Packers,6.5,0.7020678336906819,Arizona Cardinals,21,24
+10/31/2021,Atlanta Falcons,Carolina Panthers,2.5,0.5853777294052188,Atlanta Falcons,13,19
+10/31/2021,Buffalo Bills,Miami Dolphins,15.0,0.8805173453790371,Buffalo Bills,26,11
+10/31/2021,Chicago Bears,San Francisco 49ers,-4.5,0.36873660718151785,San Francisco 49ers,22,33
+10/31/2021,Cleveland Browns,Pittsburgh Steelers,5.5,0.6787157602500904,Cleveland Browns,10,15
+10/31/2021,Denver Broncos,Washington Football Team,4.0,0.6365058296423867,Denver Broncos,17,10
+10/31/2021,Detroit Lions,Philadelphia Eagles,-3.0,0.4098677478149099,Philadelphia Eagles,6,44
+10/31/2021,Houston Texans,Los Angeles Rams,-16.5,0.10463312111451245,Los Angeles Rams,22,38
+10/31/2021,Indianapolis Colts,Tennessee Titans,3.0,0.5949947396711555,Indianapolis Colts,31,34
+10/31/2021,Los Angeles Chargers,New England Patriots,3.5,0.609607816503796,Los Angeles Chargers,24,27
+10/31/2021,Minnesota Vikings,Dallas Cowboys,4.0,0.6238630944695261,Minnesota Vikings,16,20
+10/31/2021,New Orleans Saints,Tampa Bay Buccaneers,-4.0,0.3738454980749382,Tampa Bay Buccaneers,36,27
+10/31/2021,New York Jets,Cincinnati Bengals,-11.5,0.18316670093200405,Cincinnati Bengals,34,31
+10/31/2021,Seattle Seahawks,Jacksonville Jaguars,4.0,0.6339346815219029,Seattle Seahawks,31,7
+11/1/2021,Kansas City Chiefs,New York Giants,10.5,0.7933616205768806,Kansas City Chiefs,20,17
+11/4/2021,Indianapolis Colts,New York Jets,10.0,0.793963880820456,Indianapolis Colts,45,30
+11/7/2021,Baltimore Ravens,Minnesota Vikings,7.0,0.712883644171177,Baltimore Ravens,34,31
+11/7/2021,Carolina Panthers,New England Patriots,-3.5,0.3927466528009457,New England Patriots,6,24
+11/7/2021,Cincinnati Bengals,Cleveland Browns,2.0,0.5752504407642001,Cincinnati Bengals,16,41
+11/7/2021,Dallas Cowboys,Denver Broncos,10.0,0.7902607752798987,Dallas Cowboys,16,30
+11/7/2021,Jacksonville Jaguars,Buffalo Bills,-14.5,0.1306854448528332,Buffalo Bills,9,6
+11/7/2021,Kansas City Chiefs,Green Bay Packers,7.0,0.7093116446715678,Kansas City Chiefs,13,7
+11/7/2021,Los Angeles Rams,Tennessee Titans,7.0,0.7098601910763754,Los Angeles Rams,16,28
+11/7/2021,Miami Dolphins,Houston Texans,4.0,0.6369838802443158,Miami Dolphins,17,9
+11/7/2021,New Orleans Saints,Atlanta Falcons,6.5,0.7064153474508347,New Orleans Saints,25,27
+11/7/2021,New York Giants,Las Vegas Raiders,-3.0,0.40820030577743227,Las Vegas Raiders,23,16
+11/7/2021,Philadelphia Eagles,Los Angeles Chargers,-1.0,0.4733095241030518,Los Angeles Chargers,24,27
+11/7/2021,San Francisco 49ers,Arizona Cardinals,5.5,0.6674867087293418,San Francisco 49ers,17,31
+11/8/2021,Pittsburgh Steelers,Chicago Bears,7.0,0.7213052573341975,Pittsburgh Steelers,29,27
+11/11/2021,Miami Dolphins,Baltimore Ravens,-8.5,0.25127130433723827,Baltimore Ravens,22,10
+11/14/2021,Arizona Cardinals,Carolina Panthers,7.0,0.7271281190602631,Arizona Cardinals,10,34
+11/14/2021,Dallas Cowboys,Atlanta Falcons,7.5,0.7237716247742868,Dallas Cowboys,43,3
+11/14/2021,Denver Broncos,Philadelphia Eagles,1.0,0.5373196720205621,Denver Broncos,13,30
+11/14/2021,Green Bay Packers,Seattle Seahawks,3.0,0.5990347467932327,Green Bay Packers,17,0
+11/14/2021,Indianapolis Colts,Jacksonville Jaguars,10.5,0.8012804894582096,Indianapolis Colts,23,17
+11/14/2021,Las Vegas Raiders,Kansas City Chiefs,-2.5,0.42076510247301935,Kansas City Chiefs,14,41
+11/14/2021,Los Angeles Chargers,Minnesota Vikings,3.0,0.5942195260301357,Los Angeles Chargers,20,27
+11/14/2021,New England Patriots,Cleveland Browns,2.5,0.5925448850070764,New England Patriots,45,7
+11/14/2021,New York Jets,Buffalo Bills,-13.5,0.14702383265528604,Buffalo Bills,17,45
+11/14/2021,Tennessee Titans,New Orleans Saints,3.0,0.6080379291892636,Tennessee Titans,23,21
+11/14/2021,Washington Football Team,Tampa Bay Buccaneers,-10.0,0.2122340381930719,Tampa Bay Buccaneers,29,19
+11/15/2021,San Francisco 49ers,Los Angeles Rams,-3.5,0.3852161127432412,Los Angeles Rams,31,10
+11/18/2021,Atlanta Falcons,New England Patriots,-7.0,0.2839151055287596,New England Patriots,0,25
+11/21/2021,Buffalo Bills,Indianapolis Colts,7.0,0.7121612488363812,Buffalo Bills,15,41
+11/21/2021,Carolina Panthers,Washington Football Team,3.0,0.6055569232369006,Carolina Panthers,21,27
+11/21/2021,Chicago Bears,Baltimore Ravens,-1.0,0.474217292499431,Baltimore Ravens,13,16
+11/21/2021,Cleveland Browns,Detroit Lions,13.5,0.8551001350265334,Cleveland Browns,13,10
+11/21/2021,Jacksonville Jaguars,San Francisco 49ers,-6.5,0.3058159582820242,San Francisco 49ers,10,30
+11/21/2021,Kansas City Chiefs,Dallas Cowboys,2.5,0.5739157937997217,Kansas City Chiefs,19,9
+11/21/2021,Las Vegas Raiders,Cincinnati Bengals,-2.0,0.4348831571432044,Cincinnati Bengals,13,32
+11/21/2021,Los Angeles Chargers,Pittsburgh Steelers,6.0,0.6827618867735518,Los Angeles Chargers,41,37
+11/21/2021,Minnesota Vikings,Green Bay Packers,-1.0,0.4705055243756335,Green Bay Packers,34,31
+11/21/2021,New York Jets,Miami Dolphins,-3.5,0.3887183812069983,Miami Dolphins,17,24
+11/21/2021,Philadelphia Eagles,New Orleans Saints,3.0,0.6055877341422841,Philadelphia Eagles,40,29
+11/21/2021,Seattle Seahawks,Arizona Cardinals,4.5,0.6422665229237744,Seattle Seahawks,13,23
+11/21/2021,Tennessee Titans,Houston Texans,10.0,0.795602990015102,Tennessee Titans,13,22
+11/22/2021,Tampa Bay Buccaneers,New York Giants,11.5,0.8192082355014287,Tampa Bay Buccaneers,30,10
+11/25/2021,Dallas Cowboys,Las Vegas Raiders,7.0,0.7162559536658382,Dallas Cowboys,33,36
+11/25/2021,Detroit Lions,Chicago Bears,-2.0,0.4453545591023193,Chicago Bears,14,16
+11/25/2021,New Orleans Saints,Buffalo Bills,-7.0,0.29510543727504945,Buffalo Bills,6,31
+11/28/2021,Baltimore Ravens,Cleveland Browns,3.0,0.6004703631928365,Baltimore Ravens,16,10
+11/28/2021,Cincinnati Bengals,Pittsburgh Steelers,3.5,0.6210725552662847,Cincinnati Bengals,41,10
+11/28/2021,Denver Broncos,Los Angeles Chargers,-3.0,0.41290178122268345,Los Angeles Chargers,28,13
+11/28/2021,Green Bay Packers,Los Angeles Rams,-2.0,0.4429502251962299,Los Angeles Rams,36,28
+11/28/2021,Houston Texans,New York Jets,3.0,0.6038309230300756,Houston Texans,14,21
+11/28/2021,Indianapolis Colts,Tampa Bay Buccaneers,-3.0,0.4071150807767246,Tampa Bay Buccaneers,31,38
+11/28/2021,Jacksonville Jaguars,Atlanta Falcons,-1.5,0.46092691151567117,Atlanta Falcons,14,21
+11/28/2021,Miami Dolphins,Carolina Panthers,-1.0,0.4814206088415185,Carolina Panthers,33,10
+11/28/2021,New England Patriots,Tennessee Titans,7.0,0.7247046007023963,New England Patriots,36,13
+11/28/2021,New York Giants,Philadelphia Eagles,-4.0,0.3747105752497115,Philadelphia Eagles,13,7
+11/28/2021,San Francisco 49ers,Minnesota Vikings,4.0,0.630146662565138,San Francisco 49ers,34,26
+11/29/2021,Washington Football Team,Seattle Seahawks,-1.5,0.45670274670226474,Seattle Seahawks,17,15
+12/2/2021,New Orleans Saints,Dallas Cowboys,-6.5,0.3052020333781455,Dallas Cowboys,17,27
+12/5/2021,Atlanta Falcons,Tampa Bay Buccaneers,-10.5,0.20167959131258864,Tampa Bay Buccaneers,17,30
+12/5/2021,Chicago Bears,Arizona Cardinals,-7.5,0.2785512889757501,Arizona Cardinals,22,33
+12/5/2021,Cincinnati Bengals,Los Angeles Chargers,2.5,0.5888066866671653,Cincinnati Bengals,22,41
+12/5/2021,Detroit Lions,Minnesota Vikings,-7.0,0.29085646082854927,Minnesota Vikings,29,27
+12/5/2021,Houston Texans,Indianapolis Colts,-10.0,0.21673004219481845,Indianapolis Colts,0,31
+12/5/2021,Kansas City Chiefs,Denver Broncos,8.5,0.7523999379734725,Kansas City Chiefs,22,9
+12/5/2021,Las Vegas Raiders,Washington Football Team,1.5,0.5490639456635127,Las Vegas Raiders,15,17
+12/5/2021,Los Angeles Rams,Jacksonville Jaguars,14.0,0.8607786596942867,Los Angeles Rams,37,7
+12/5/2021,Miami Dolphins,New York Giants,7.0,0.7209727559917184,Miami Dolphins,20,9
+12/5/2021,New York Jets,Philadelphia Eagles,-5.0,0.34384040709156577,Philadelphia Eagles,18,33
+12/5/2021,Pittsburgh Steelers,Baltimore Ravens,-4.0,0.3822277781553642,Baltimore Ravens,20,19
+12/5/2021,Seattle Seahawks,San Francisco 49ers,-3.0,0.4069650818985838,San Francisco 49ers,30,23
+12/6/2021,Buffalo Bills,New England Patriots,3.0,0.5993290538419435,Buffalo Bills,10,14
+12/9/2021,Minnesota Vikings,Pittsburgh Steelers,3.5,0.6195666528863981,Minnesota Vikings,36,28
+12/12/2021,Carolina Panthers,Atlanta Falcons,2.5,0.5942495563718994,Carolina Panthers,21,29
+12/12/2021,Cincinnati Bengals,San Francisco 49ers,-1.5,0.45344512436616763,San Francisco 49ers,23,26
+12/12/2021,Cleveland Browns,Baltimore Ravens,3.0,0.6003803385315722,Cleveland Browns,24,22
+12/12/2021,Denver Broncos,Detroit Lions,12.5,0.8395099333625805,Denver Broncos,38,10
+12/12/2021,Green Bay Packers,Chicago Bears,12.0,0.8300624364516803,Green Bay Packers,45,30
+12/12/2021,Houston Texans,Seattle Seahawks,-9.5,0.23270098798747388,Seattle Seahawks,13,33
+12/12/2021,Kansas City Chiefs,Las Vegas Raiders,9.5,0.7820039841587758,Kansas City Chiefs,48,9
+12/12/2021,Los Angeles Chargers,New York Giants,9.0,0.7673584385305353,Los Angeles Chargers,37,21
+12/12/2021,New York Jets,New Orleans Saints,-4.5,0.36848415631740455,New Orleans Saints,9,30
+12/12/2021,Tampa Bay Buccaneers,Buffalo Bills,3.5,0.6107263227423293,Tampa Bay Buccaneers,33,27
+12/12/2021,Tennessee Titans,Jacksonville Jaguars,8.5,0.7566584444824054,Tennessee Titans,20,0
+12/12/2021,Washington Football Team,Dallas Cowboys,-6.5,0.3067135136899527,Dallas Cowboys,20,27
+12/13/2021,Arizona Cardinals,Los Angeles Rams,3.0,0.596885898308536,Arizona Cardinals,23,30
+12/16/2021,Los Angeles Chargers,Kansas City Chiefs,-3.0,0.3971464382469844,Kansas City Chiefs,28,34
+12/18/2021,Indianapolis Colts,New England Patriots,1.5,0.5502373673696942,Indianapolis Colts,27,17
+12/19/2021,Baltimore Ravens,Green Bay Packers,-9.0,0.24281593551561706,Green Bay Packers,30,31
+12/19/2021,Buffalo Bills,Carolina Panthers,14.5,0.8706733766059351,Buffalo Bills,31,14
+12/19/2021,Denver Broncos,Cincinnati Bengals,3.0,0.604735944289642,Denver Broncos,10,15
+12/19/2021,Detroit Lions,Arizona Cardinals,-13.0,0.1600968666186093,Arizona Cardinals,30,12
+12/19/2021,Jacksonville Jaguars,Houston Texans,6.0,0.6902645479129351,Jacksonville Jaguars,16,30
+12/19/2021,Miami Dolphins,New York Jets,10.0,0.7969962833428287,Miami Dolphins,31,24
+12/19/2021,New York Giants,Dallas Cowboys,-12.0,0.17793200466139988,Dallas Cowboys,6,21
+12/19/2021,Pittsburgh Steelers,Tennessee Titans,1.0,0.5353826395958322,Pittsburgh Steelers,19,13
+12/19/2021,San Francisco 49ers,Atlanta Falcons,9.0,0.771009540794454,San Francisco 49ers,31,13
+12/19/2021,Tampa Bay Buccaneers,New Orleans Saints,11.5,0.8207582986870551,Tampa Bay Buccaneers,0,9
+12/20/2021,Chicago Bears,Minnesota Vikings,-7.0,0.2917097859982741,Minnesota Vikings,9,17
+12/20/2021,Cleveland Browns,Las Vegas Raiders,-1.0,0.48639183617295584,Las Vegas Raiders,14,16
+12/21/2021,Los Angeles Rams,Seattle Seahawks,7.0,0.7140032237306636,Los Angeles Rams,20,10
+12/21/2021,Philadelphia Eagles,Washington Football Team,10.0,0.7913737712385844,Philadelphia Eagles,27,17
+12/23/2021,Tennessee Titans,San Francisco 49ers,-3.5,0.39085069879735307,San Francisco 49ers,20,17
+12/25/2021,Arizona Cardinals,Indianapolis Colts,3.0,0.589698260144659,Arizona Cardinals,16,22
+12/25/2021,Green Bay Packers,Cleveland Browns,7.5,0.733791948833714,Green Bay Packers,24,22
+12/26/2021,Atlanta Falcons,Detroit Lions,7.5,0.7277945119671916,Atlanta Falcons,20,16
+12/26/2021,Carolina Panthers,Tampa Bay Buccaneers,-11.0,0.19755765262037978,Tampa Bay Buccaneers,6,32
+12/26/2021,Cincinnati Bengals,Baltimore Ravens,7.5,0.7316821077962886,Cincinnati Bengals,41,21
+12/26/2021,Dallas Cowboys,Washington Football Team,10.0,0.7880080175276551,Dallas Cowboys,56,14
+12/26/2021,Houston Texans,Los Angeles Chargers,-13.0,0.16048277399236313,Los Angeles Chargers,41,29
+12/26/2021,Kansas City Chiefs,Pittsburgh Steelers,10.0,0.7960060135285415,Kansas City Chiefs,36,10
+12/26/2021,Las Vegas Raiders,Denver Broncos,-1.0,0.4718152545262858,Denver Broncos,17,13
+12/26/2021,Minnesota Vikings,Los Angeles Rams,-3.0,0.4085530351985935,Los Angeles Rams,23,30
+12/26/2021,New England Patriots,Buffalo Bills,1.0,0.5479179186327324,New England Patriots,21,33
+12/26/2021,New York Jets,Jacksonville Jaguars,2.5,0.5926071711897121,New York Jets,26,21
+12/26/2021,Philadelphia Eagles,New York Giants,11.0,0.8160255381955027,Philadelphia Eagles,34,10
+12/26/2021,Seattle Seahawks,Chicago Bears,7.0,0.721694633939251,Seattle Seahawks,24,25
+12/27/2021,New Orleans Saints,Miami Dolphins,-3.0,0.41099567913077295,Miami Dolphins,3,20
+1/2/2022,Baltimore Ravens,Los Angeles Rams,-7.0,0.28976261583383756,Los Angeles Rams,19,20
+1/2/2022,Buffalo Bills,Atlanta Falcons,14.0,0.8624849729174954,Buffalo Bills,29,15
+1/2/2022,Chicago Bears,New York Giants,6.5,0.7109406849618572,Chicago Bears,29,3
+1/2/2022,Cincinnati Bengals,Kansas City Chiefs,-3.5,0.38616493299852034,Kansas City Chiefs,34,31
+1/2/2022,Dallas Cowboys,Arizona Cardinals,6.5,0.7040123040611032,Dallas Cowboys,22,25
+1/2/2022,Green Bay Packers,Minnesota Vikings,13.0,0.8464729642071397,Green Bay Packers,37,10
+1/2/2022,Indianapolis Colts,Las Vegas Raiders,8.5,0.7594163241289636,Indianapolis Colts,20,23
+1/2/2022,Los Angeles Chargers,Denver Broncos,7.5,0.7261460447503633,Los Angeles Chargers,34,13
+1/2/2022,New England Patriots,Jacksonville Jaguars,17.5,0.910446366629064,New England Patriots,50,10
+1/2/2022,New Orleans Saints,Carolina Panthers,7.0,0.7259294043121438,New Orleans Saints,18,10
+1/2/2022,New York Jets,Tampa Bay Buccaneers,-14.0,0.14211010427864113,Tampa Bay Buccaneers,24,28
+1/2/2022,San Francisco 49ers,Houston Texans,13.5,0.8551193848390378,San Francisco 49ers,23,7
+1/2/2022,Seattle Seahawks,Detroit Lions,8.5,0.7572619610668477,Seattle Seahawks,51,29
+1/2/2022,Tennessee Titans,Miami Dolphins,3.0,0.5968978975362683,Tennessee Titans,34,3
+1/2/2022,Washington Football Team,Philadelphia Eagles,-4.5,0.3568496085175997,Philadelphia Eagles,16,20
+1/3/2022,Pittsburgh Steelers,Cleveland Browns,2.0,0.5677310916389121,Pittsburgh Steelers,26,14
+1/8/2022,Denver Broncos,Kansas City Chiefs,-11.5,0.1858117644021832,Kansas City Chiefs,24,28
+1/8/2022,Philadelphia Eagles,Dallas Cowboys,-6.0,0.3203155786422454,Dallas Cowboys,26,51
+1/9/2022,Arizona Cardinals,Seattle Seahawks,5.0,0.653052300297859,Arizona Cardinals,30,38
+1/9/2022,Atlanta Falcons,New Orleans Saints,-4.5,0.3666223630194964,New Orleans Saints,20,30
+1/9/2022,Baltimore Ravens,Pittsburgh Steelers,3.0,0.6038400425740738,Baltimore Ravens,13,16
+1/9/2022,Buffalo Bills,New York Jets,16.0,0.8921645143361882,Buffalo Bills,27,10
+1/9/2022,Cleveland Browns,Cincinnati Bengals,6.5,0.7051759466553009,Cleveland Browns,21,16
+1/9/2022,Detroit Lions,Green Bay Packers,-4.0,0.3733556486151348,Green Bay Packers,37,30
+1/9/2022,Houston Texans,Tennessee Titans,-10.5,0.20879207251934745,Tennessee Titans,25,28
+1/9/2022,Jacksonville Jaguars,Indianapolis Colts,-14.0,0.14037557735687628,Indianapolis Colts,26,11
+1/9/2022,Las Vegas Raiders,Los Angeles Chargers,-3.0,0.40164851069343965,Los Angeles Chargers,35,32
+1/9/2022,Los Angeles Rams,San Francisco 49ers,-3.5,0.39852258917979977,San Francisco 49ers,24,27
+1/9/2022,Miami Dolphins,New England Patriots,-6.0,0.324987492118337,New England Patriots,33,24
+1/9/2022,Minnesota Vikings,Chicago Bears,3.5,0.615872676112198,Minnesota Vikings,31,17
+1/9/2022,New York Giants,Washington Football Team,-6.0,0.3275826360695897,Washington Football Team,7,22
+1/9/2022,Tampa Bay Buccaneers,Carolina Panthers,10.5,0.8061323706457507,Tampa Bay Buccaneers,41,17
+1/15/2022,Buffalo Bills,New England Patriots,4.5,0.6708644156984584,Buffalo Bills,47,17
+1/15/2022,Cincinnati Bengals,Las Vegas Raiders,6.0,0.7083123600338131,Cincinnati Bengals,26,19
+1/16/2022,Dallas Cowboys,San Francisco 49ers,3.5,0.6365072052382715,Dallas Cowboys,17,23
+1/16/2022,Kansas City Chiefs,Pittsburgh Steelers,12.5,0.8504315190853226,Kansas City Chiefs,42,21
+1/16/2022,Tampa Bay Buccaneers,Philadelphia Eagles,7.0,0.7330428232268338,Tampa Bay Buccaneers,31,15
+1/17/2022,Los Angeles Rams,Arizona Cardinals,3.5,0.6389542583709366,Los Angeles Rams,34,11
+1/22/2022,Green Bay Packers,San Francisco 49ers,5.5,0.6917386858339835,Green Bay Packers,10,13
+1/22/2022,Tennessee Titans,Cincinnati Bengals,4.0,0.65046695225256,Tennessee Titans,16,19
+1/23/2022,Kansas City Chiefs,Buffalo Bills,2.5,0.595587334529831,Kansas City Chiefs,42,36
+1/23/2022,Tampa Bay Buccaneers,Los Angeles Rams,3.0,0.621508514559077,Tampa Bay Buccaneers,27,30
+1/30/2022,Kansas City Chiefs,Cincinnati Bengals,7.0,0.728215387555387,Kansas City Chiefs,24,27
+1/30/2022,Los Angeles Rams,San Francisco 49ers,3.5,0.6363695076581741,Los Angeles Rams,20,17
+2/13/2022,Cincinnati Bengals,Los Angeles Rams,-4.5,0.292343018038326,Los Angeles Rams,20,23
+9/8/2022,Los Angeles Rams,Buffalo Bills,-2.0,0.4374786225964709,Buffalo Bills,10,31
+9/11/2022,Arizona Cardinals,Kansas City Chiefs,-6.0,0.3166961182389576,Kansas City Chiefs,21,44
+9/11/2022,Atlanta Falcons,New Orleans Saints,-5.5,0.33831820534974455,New Orleans Saints,26,27
+9/11/2022,Carolina Panthers,Cleveland Browns,1.0,0.5414050364173703,Carolina Panthers,24,26
+9/11/2022,Chicago Bears,San Francisco 49ers,-6.5,0.31478048917232493,San Francisco 49ers,19,10
+9/11/2022,Cincinnati Bengals,Pittsburgh Steelers,7.0,0.7157540242188543,Cincinnati Bengals,20,23
+9/11/2022,Dallas Cowboys,Tampa Bay Buccaneers,-2.5,0.42393212340752046,Tampa Bay Buccaneers,3,19
+9/11/2022,Detroit Lions,Philadelphia Eagles,-5.5,0.3348657367947445,Philadelphia Eagles,35,38
+9/11/2022,Los Angeles Chargers,Las Vegas Raiders,3.5,0.6104314672609277,Los Angeles Chargers,24,19
+9/11/2022,Miami Dolphins,New England Patriots,3.0,0.6001045856602709,Miami Dolphins,20,7
+9/11/2022,Minnesota Vikings,Green Bay Packers,2.0,0.5691097569050547,Minnesota Vikings,23,7
+9/11/2022,New York Jets,Baltimore Ravens,-6.5,0.3103509970758687,Baltimore Ravens,9,24
+9/11/2022,Tennessee Titans,New York Giants,5.5,0.6756151596310999,Tennessee Titans,20,21
+9/11/2022,Washington Commanders,Jacksonville Jaguars,3.0,0.602986952757297,Washington Commanders,28,22
+9/12/2022,Seattle Seahawks,Denver Broncos,-6.0,0.32417769437196237,Denver Broncos,17,16
+9/15/2022,Kansas City Chiefs,Los Angeles Chargers,4.0,0.6343665684113045,Kansas City Chiefs,27,24
+9/18/2022,Baltimore Ravens,Miami Dolphins,3.5,0.6185247772178206,Baltimore Ravens,38,42
+9/18/2022,Cleveland Browns,New York Jets,6.5,0.7142740211845819,Cleveland Browns,30,31
+9/18/2022,Dallas Cowboys,Cincinnati Bengals,-7.0,0.2928692710636669,Cincinnati Bengals,20,17
+9/18/2022,Denver Broncos,Houston Texans,10.0,0.7861484620489472,Denver Broncos,16,9
+9/18/2022,Detroit Lions,Washington Commanders,1.0,0.5318594563184179,Detroit Lions,36,27
+9/18/2022,Green Bay Packers,Chicago Bears,10.0,0.7797630613757546,Green Bay Packers,27,10
+9/18/2022,Jacksonville Jaguars,Indianapolis Colts,-3.0,0.4106082437984249,Indianapolis Colts,24,0
+9/18/2022,Las Vegas Raiders,Arizona Cardinals,5.5,0.6779212633719447,Las Vegas Raiders,23,29
+9/18/2022,Los Angeles Rams,Atlanta Falcons,10.0,0.779176982891311,Los Angeles Rams,31,27
+9/18/2022,New Orleans Saints,Tampa Bay Buccaneers,-2.5,0.4215991570467136,Tampa Bay Buccaneers,10,20
+9/18/2022,New York Giants,Carolina Panthers,-1.0,0.4781418423182125,Carolina Panthers,19,16
+9/18/2022,Pittsburgh Steelers,New England Patriots,-3.0,0.42459055245755006,New England Patriots,14,17
+9/18/2022,San Francisco 49ers,Seattle Seahawks,8.5,0.7525681161370845,San Francisco 49ers,27,7
+9/19/2022,Buffalo Bills,Tennessee Titans,10.0,0.7929053819297813,Buffalo Bills,41,7
+9/19/2022,Philadelphia Eagles,Minnesota Vikings,2.5,0.5758380813798869,Philadelphia Eagles,24,7
+9/22/2022,Cleveland Browns,Pittsburgh Steelers,4.5,0.6521463876622193,Cleveland Browns,29,17
+9/25/2022,Arizona Cardinals,Los Angeles Rams,-3.5,0.39410948422965714,Los Angeles Rams,12,20
+9/25/2022,Carolina Panthers,New Orleans Saints,-2.0,0.4480267798950219,New Orleans Saints,22,14
+9/25/2022,Chicago Bears,Houston Texans,3.0,0.6062230080703145,Chicago Bears,23,20
+9/25/2022,Denver Broncos,San Francisco 49ers,-1.5,0.4581357343197699,San Francisco 49ers,11,10
+9/25/2022,Indianapolis Colts,Kansas City Chiefs,-5.0,0.3358481956148134,Kansas City Chiefs,20,17
+9/25/2022,Los Angeles Chargers,Jacksonville Jaguars,6.5,0.6978491901523916,Los Angeles Chargers,10,38
+9/25/2022,Miami Dolphins,Buffalo Bills,-4.0,0.36498432939825254,Buffalo Bills,21,19
+9/25/2022,Minnesota Vikings,Detroit Lions,6.5,0.696185327254677,Minnesota Vikings,28,24
+9/25/2022,New England Patriots,Baltimore Ravens,-2.5,0.4230299376313313,Baltimore Ravens,26,37
+9/25/2022,New York Jets,Cincinnati Bengals,-6.5,0.3072960604070222,Cincinnati Bengals,12,27
+9/25/2022,Seattle Seahawks,Atlanta Falcons,1.0,0.5367351067087477,Seattle Seahawks,23,27
+9/25/2022,Tampa Bay Buccaneers,Green Bay Packers,1.5,0.5637763106641139,Tampa Bay Buccaneers,12,14
+9/25/2022,Tennessee Titans,Las Vegas Raiders,-2.0,0.4370746598785065,Las Vegas Raiders,24,22
+9/25/2022,Washington Commanders,Philadelphia Eagles,-6.0,0.3165644991194563,Philadelphia Eagles,8,24
+9/26/2022,New York Giants,Dallas Cowboys,1.0,0.5489477929698017,New York Giants,16,23
+9/29/2022,Cincinnati Bengals,Miami Dolphins,4.0,0.6268974489157036,Cincinnati Bengals,27,15
+10/2/2022,Atlanta Falcons,Cleveland Browns,-1.0,0.4699081356909243,Cleveland Browns,23,20
+10/2/2022,Baltimore Ravens,Buffalo Bills,-3.0,0.40305770842761257,Buffalo Bills,20,23
+10/2/2022,Carolina Panthers,Arizona Cardinals,1.0,0.5451177598656949,Carolina Panthers,16,26
+10/2/2022,Dallas Cowboys,Washington Commanders,3.0,0.6069670249289378,Dallas Cowboys,25,10
+10/2/2022,Detroit Lions,Seattle Seahawks,3.5,0.6179650143579385,Detroit Lions,45,48
+10/2/2022,Green Bay Packers,New England Patriots,9.5,0.7816864717063665,Green Bay Packers,27,24
+10/2/2022,Houston Texans,Los Angeles Chargers,-5.5,0.3402042522802538,Los Angeles Chargers,24,34
+10/2/2022,Indianapolis Colts,Tennessee Titans,3.5,0.6203091923943592,Indianapolis Colts,17,24
+10/2/2022,Las Vegas Raiders,Denver Broncos,2.5,0.5823783325114374,Las Vegas Raiders,32,23
+10/2/2022,New Orleans Saints,Minnesota Vikings,-4.0,0.2911308964104748,Minnesota Vikings,25,28
+10/2/2022,New York Giants,Chicago Bears,3.0,0.606388504440303,New York Giants,20,12
+10/2/2022,Philadelphia Eagles,Jacksonville Jaguars,6.5,0.7016801492582625,Philadelphia Eagles,29,21
+10/2/2022,Pittsburgh Steelers,New York Jets,3.0,0.6076242305169051,Pittsburgh Steelers,20,24
+10/2/2022,Tampa Bay Buccaneers,Kansas City Chiefs,1.5,0.5529159020790133,Tampa Bay Buccaneers,31,41
+10/3/2022,San Francisco 49ers,Los Angeles Rams,1.5,0.5602161300197726,San Francisco 49ers,24,9
+10/6/2022,Denver Broncos,Indianapolis Colts,3.0,0.6072156194102993,Denver Broncos,9,12
+10/9/2022,Arizona Cardinals,Philadelphia Eagles,-5.5,0.32791384240262716,Philadelphia Eagles,17,20
+10/9/2022,Baltimore Ravens,Cincinnati Bengals,3.0,0.5988174972698623,Baltimore Ravens,19,17
+10/9/2022,Buffalo Bills,Pittsburgh Steelers,14.0,0.8647473066591999,Buffalo Bills,38,3
+10/9/2022,Carolina Panthers,San Francisco 49ers,-6.0,0.3237475194379501,San Francisco 49ers,15,37
+10/9/2022,Cleveland Browns,Los Angeles Chargers,-1.5,0.46147582961230404,Los Angeles Chargers,28,30
+10/9/2022,Green Bay Packers,New York Giants,9.0,0.6865954270026269,Green Bay Packers,22,27
+10/9/2022,Jacksonville Jaguars,Houston Texans,7.0,0.7226666117634774,Jacksonville Jaguars,6,13
+10/9/2022,Los Angeles Rams,Dallas Cowboys,5.0,0.659758427378655,Los Angeles Rams,10,22
+10/9/2022,Minnesota Vikings,Chicago Bears,8.5,0.7553550608928538,Minnesota Vikings,29,22
+10/9/2022,New England Patriots,Detroit Lions,3.0,0.5970349052630133,New England Patriots,29,0
+10/9/2022,New Orleans Saints,Seattle Seahawks,5.5,0.6750430795155548,New Orleans Saints,39,32
+10/9/2022,New York Jets,Miami Dolphins,-3.0,0.40753264424759117,Miami Dolphins,40,17
+10/9/2022,Tampa Bay Buccaneers,Atlanta Falcons,10.5,0.7977439743591087,Tampa Bay Buccaneers,21,15
+10/9/2022,Washington Commanders,Tennessee Titans,-1.0,0.4759923700609652,Tennessee Titans,17,21
+10/10/2022,Kansas City Chiefs,Las Vegas Raiders,7.0,0.7149178186561699,Kansas City Chiefs,30,29
+10/13/2022,Chicago Bears,Washington Commanders,-1.0,0.4831685916218626,Washington Commanders,7,12
+10/16/2022,Atlanta Falcons,San Francisco 49ers,-4.0,0.3764403705624605,San Francisco 49ers,28,14
+10/16/2022,Cleveland Browns,New England Patriots,2.5,0.5881087956793329,Cleveland Browns,15,38
+10/16/2022,Green Bay Packers,New York Jets,7.5,0.7286306115775556,Green Bay Packers,10,27
+10/16/2022,Indianapolis Colts,Jacksonville Jaguars,1.0,0.5367125112182641,Indianapolis Colts,34,27
+10/16/2022,Kansas City Chiefs,Buffalo Bills,-2.5,0.4146322687822566,Buffalo Bills,20,24
+10/16/2022,Los Angeles Rams,Carolina Panthers,10.0,0.7885985231970076,Los Angeles Rams,24,10
+10/16/2022,Miami Dolphins,Minnesota Vikings,-3.0,0.4094615038163626,Minnesota Vikings,16,24
+10/16/2022,New Orleans Saints,Cincinnati Bengals,-3.0,0.41123982748207405,Cincinnati Bengals,26,30
+10/16/2022,New York Giants,Baltimore Ravens,-5.5,0.33633453600899854,Baltimore Ravens,24,20
+10/16/2022,Philadelphia Eagles,Dallas Cowboys,6.5,0.7064287235278288,Philadelphia Eagles,26,17
+10/16/2022,Pittsburgh Steelers,Tampa Bay Buccaneers,-10.0,0.21712943577791907,Tampa Bay Buccaneers,20,18
+10/16/2022,Seattle Seahawks,Arizona Cardinals,-2.5,0.4223871538257016,Arizona Cardinals,19,9
+10/17/2022,Los Angeles Chargers,Denver Broncos,4.0,0.6304445119928432,Los Angeles Chargers,19,16
+10/20/2022,Arizona Cardinals,New Orleans Saints,2.5,0.588693830964211,Arizona Cardinals,42,34
+10/23/2022,Baltimore Ravens,Cleveland Browns,6.5,0.7029666225945032,Baltimore Ravens,23,20
+10/23/2022,Carolina Panthers,Tampa Bay Buccaneers,-13.0,0.16384520652885895,Tampa Bay Buccaneers,21,3
+10/23/2022,Cincinnati Bengals,Atlanta Falcons,6.5,0.7019028582365239,Cincinnati Bengals,35,17
+10/23/2022,Dallas Cowboys,Detroit Lions,7.0,0.7173022076663553,Dallas Cowboys,24,6
+10/23/2022,Denver Broncos,New York Jets,-2.0,0.44662145437044903,New York Jets,9,16
+10/23/2022,Jacksonville Jaguars,New York Giants,3.0,0.6044549109190439,Jacksonville Jaguars,17,23
+10/23/2022,Las Vegas Raiders,Houston Texans,7.0,0.7155464169454271,Las Vegas Raiders,38,20
+10/23/2022,Los Angeles Chargers,Seattle Seahawks,4.5,0.641898665829948,Los Angeles Chargers,23,37
+10/23/2022,Miami Dolphins,Pittsburgh Steelers,7.0,0.7175298388566735,Miami Dolphins,16,10
+10/23/2022,San Francisco 49ers,Kansas City Chiefs,-1.0,0.47549004490606567,Kansas City Chiefs,23,44
+10/23/2022,Tennessee Titans,Indianapolis Colts,2.5,0.5878239979715986,Tennessee Titans,19,10
+10/23/2022,Washington Commanders,Green Bay Packers,-4.0,0.380840798149027,Green Bay Packers,23,21
+10/24/2022,New England Patriots,Chicago Bears,8.5,0.7617518457587097,New England Patriots,14,33
+10/27/2022,Tampa Bay Buccaneers,Baltimore Ravens,2.0,0.566183602502303,Tampa Bay Buccaneers,22,27
+10/30/2022,Atlanta Falcons,Carolina Panthers,4.0,0.6365295719927792,Atlanta Falcons,37,34
+10/30/2022,Buffalo Bills,Green Bay Packers,10.5,0.8023519537571739,Buffalo Bills,27,17
+10/30/2022,Dallas Cowboys,Chicago Bears,10.0,0.7910366954539008,Dallas Cowboys,49,29
+10/30/2022,Detroit Lions,Miami Dolphins,-3.5,0.3902575734915655,Miami Dolphins,27,31
+10/30/2022,Houston Texans,Tennessee Titans,-1.0,0.4780643066063256,Tennessee Titans,10,17
+10/30/2022,Indianapolis Colts,Washington Commanders,3.0,0.6081147839281914,Indianapolis Colts,16,17
+10/30/2022,Jacksonville Jaguars,Denver Broncos,1.0,0.4442626081263666,Denver Broncos,17,21
+10/30/2022,Los Angeles Rams,San Francisco 49ers,1.0,0.5414050364173703,Los Angeles Rams,14,31
+10/30/2022,Minnesota Vikings,Arizona Cardinals,4.0,0.6296798826482776,Minnesota Vikings,34,26
+10/30/2022,New Orleans Saints,Las Vegas Raiders,-1.0,0.46880998687263953,Las Vegas Raiders,24,0
+10/30/2022,New York Jets,New England Patriots,-3.0,0.4182410741986473,New England Patriots,17,22
+10/30/2022,Philadelphia Eagles,Pittsburgh Steelers,11.5,0.8247236173381381,Philadelphia Eagles,35,13
+10/30/2022,Seattle Seahawks,New York Giants,3.0,0.6019506181121768,Seattle Seahawks,27,13
+10/31/2022,Cleveland Browns,Cincinnati Bengals,-3.0,0.4057684954213187,Cincinnati Bengals,32,13
+11/3/2022,Houston Texans,Philadelphia Eagles,-14.0,0.14219197112668927,Philadelphia Eagles,17,29
+11/6/2022,Arizona Cardinals,Seattle Seahawks,2.0,0.5634468102544482,Arizona Cardinals,21,31
+11/6/2022,Atlanta Falcons,Los Angeles Chargers,-2.5,0.4264577802575374,Los Angeles Chargers,17,20
+11/6/2022,Chicago Bears,Miami Dolphins,-4.0,0.3821668611587749,Miami Dolphins,32,35
+11/6/2022,Cincinnati Bengals,Carolina Panthers,7.0,0.7209910364750203,Cincinnati Bengals,42,21
+11/6/2022,Detroit Lions,Green Bay Packers,-4.0,0.375543447493086,Green Bay Packers,15,9
+11/6/2022,Jacksonville Jaguars,Las Vegas Raiders,-2.5,0.42216329990383716,Las Vegas Raiders,27,20
+11/6/2022,Kansas City Chiefs,Tennessee Titans,14.0,0.8599312280381962,Kansas City Chiefs,20,17
+11/6/2022,New England Patriots,Indianapolis Colts,5.0,0.6685831334502078,New England Patriots,26,3
+11/6/2022,New York Jets,Buffalo Bills,-10.5,0.21133430200478415,Buffalo Bills,20,17
+11/6/2022,Tampa Bay Buccaneers,Los Angeles Rams,3.0,0.6029034346125307,Tampa Bay Buccaneers,16,13
+11/6/2022,Washington Commanders,Minnesota Vikings,-3.0,0.40950829146498846,Minnesota Vikings,17,20
+11/7/2022,New Orleans Saints,Baltimore Ravens,-1.5,0.45989999378042695,Baltimore Ravens,13,27
+11/10/2022,Carolina Panthers,Atlanta Falcons,-2.5,0.427620527627524,Atlanta Falcons,25,15
+11/13/2022,Buffalo Bills,Minnesota Vikings,6.0,0.6899222185693861,Buffalo Bills,30,33
+11/13/2022,Chicago Bears,Detroit Lions,3.0,0.6018269801866724,Chicago Bears,30,31
+11/13/2022,Green Bay Packers,Dallas Cowboys,-3.5,0.3879329052227353,Dallas Cowboys,31,28
+11/13/2022,Kansas City Chiefs,Jacksonville Jaguars,9.5,0.7754449247772297,Kansas City Chiefs,27,17
+11/13/2022,Las Vegas Raiders,Indianapolis Colts,4.0,0.6366252010437532,Las Vegas Raiders,20,25
+11/13/2022,Los Angeles Rams,Arizona Cardinals,3.5,0.6214340162329831,Los Angeles Rams,17,27
+11/13/2022,Miami Dolphins,Cleveland Browns,3.0,0.5972307853030037,Miami Dolphins,39,17
+11/13/2022,New York Giants,Houston Texans,4.5,0.6541656943385378,New York Giants,24,16
+11/13/2022,Pittsburgh Steelers,New Orleans Saints,1.0,0.5365550547871717,Pittsburgh Steelers,20,10
+11/13/2022,San Francisco 49ers,Los Angeles Chargers,8.0,0.7416895903155474,San Francisco 49ers,22,16
+11/13/2022,Tampa Bay Buccaneers,Seattle Seahawks,2.5,0.4799952207950048,Seattle Seahawks,21,16
+11/13/2022,Tennessee Titans,Denver Broncos,2.5,0.5949095975189241,Tennessee Titans,17,10
+11/14/2022,Philadelphia Eagles,Washington Commanders,11.0,0.8118550379607545,Philadelphia Eagles,21,32
+11/17/2022,Green Bay Packers,Tennessee Titans,3.0,0.5996950675517296,Green Bay Packers,17,27
+11/20/2022,Atlanta Falcons,Chicago Bears,2.5,0.5828203302627963,Atlanta Falcons,27,24
+11/20/2022,Baltimore Ravens,Carolina Panthers,12.5,0.8387933241245993,Baltimore Ravens,13,3
+11/20/2022,Buffalo Bills,Cleveland Browns,7.5,0.6441897655617232,Buffalo Bills,31,23
+11/20/2022,Denver Broncos,Las Vegas Raiders,2.5,0.5893566644705723,Denver Broncos,16,22
+11/20/2022,Houston Texans,Washington Commanders,-3.0,0.4102861808193596,Washington Commanders,10,23
+11/20/2022,Indianapolis Colts,Philadelphia Eagles,-6.0,0.3185603863665089,Philadelphia Eagles,16,17
+11/20/2022,Los Angeles Chargers,Kansas City Chiefs,-5.5,0.32768629521475856,Kansas City Chiefs,27,30
+11/20/2022,Minnesota Vikings,Dallas Cowboys,-2.0,0.43972719586446524,Dallas Cowboys,3,40
+11/20/2022,New England Patriots,New York Jets,3.5,0.6239590433867302,New England Patriots,10,3
+11/20/2022,New Orleans Saints,Los Angeles Rams,2.5,0.5923169587974746,New Orleans Saints,27,20
+11/20/2022,New York Giants,Detroit Lions,3.0,0.60718799854356,New York Giants,18,31
+11/20/2022,Pittsburgh Steelers,Cincinnati Bengals,-3.5,0.39428801371097877,Cincinnati Bengals,30,37
+11/21/2022,Arizona Cardinals,San Francisco 49ers,-10.0,0.16058143433411512,San Francisco 49ers,10,38
+11/24/2022,Dallas Cowboys,New York Giants,10.0,0.7914507158724357,Dallas Cowboys,28,20
+11/24/2022,Detroit Lions,Buffalo Bills,-9.5,0.22689455544482687,Buffalo Bills,25,28
+11/24/2022,Minnesota Vikings,New England Patriots,2.5,0.5836426714076315,Minnesota Vikings,33,26
+11/27/2022,Arizona Cardinals,Los Angeles Chargers,-2.5,0.42386267936386984,Los Angeles Chargers,24,25
+11/27/2022,Carolina Panthers,Denver Broncos,-1.0,0.48436855777717663,Denver Broncos,23,10
+11/27/2022,Cleveland Browns,Tampa Bay Buccaneers,-3.0,0.4128577245626491,Tampa Bay Buccaneers,23,17
+11/27/2022,Jacksonville Jaguars,Baltimore Ravens,-3.5,0.3938841003078574,Baltimore Ravens,28,27
+11/27/2022,Kansas City Chiefs,Los Angeles Rams,15.5,0.8850706071703007,Kansas City Chiefs,26,10
+11/27/2022,Miami Dolphins,Houston Texans,14.0,0.8632934637646866,Miami Dolphins,30,15
+11/27/2022,New York Jets,Chicago Bears,7.5,0.7353079026707372,New York Jets,31,10
+11/27/2022,Philadelphia Eagles,Green Bay Packers,6.5,0.7063217049401013,Philadelphia Eagles,40,33
+11/27/2022,San Francisco 49ers,New Orleans Saints,8.5,0.7551568636857329,San Francisco 49ers,13,0
+11/27/2022,Seattle Seahawks,Las Vegas Raiders,4.0,0.6349953207133611,Seattle Seahawks,34,40
+11/27/2022,Tennessee Titans,Cincinnati Bengals,-1.0,0.4777775661303413,Cincinnati Bengals,16,20
+11/27/2022,Washington Commanders,Atlanta Falcons,3.5,0.6255459684437721,Washington Commanders,19,13
+11/28/2022,Indianapolis Colts,Pittsburgh Steelers,2.5,0.5901191599355232,Indianapolis Colts,17,24
+12/1/2022,New England Patriots,Buffalo Bills,-4.0,0.3820325848114527,Buffalo Bills,10,24
+12/4/2022,Atlanta Falcons,Pittsburgh Steelers,-1.5,0.4616393969157996,Pittsburgh Steelers,16,19
+12/4/2022,Baltimore Ravens,Denver Broncos,9.0,0.7720544275905054,Baltimore Ravens,10,9
+12/4/2022,Chicago Bears,Green Bay Packers,-3.5,0.3952048687031174,Green Bay Packers,19,28
+12/4/2022,Cincinnati Bengals,Kansas City Chiefs,-2.5,0.41856603222761507,Kansas City Chiefs,27,24
+12/4/2022,Dallas Cowboys,Indianapolis Colts,11.0,0.814463293163017,Dallas Cowboys,54,19
+12/4/2022,Detroit Lions,Jacksonville Jaguars,1.0,0.5364945391173399,Detroit Lions,40,14
+12/4/2022,Houston Texans,Cleveland Browns,-7.5,0.2782114805402196,Cleveland Browns,14,27
+12/4/2022,Las Vegas Raiders,Los Angeles Chargers,2.5,0.5818841307003797,Las Vegas Raiders,27,20
+12/4/2022,Los Angeles Rams,Seattle Seahawks,-6.5,0.3056759480672429,Seattle Seahawks,23,27
+12/4/2022,Minnesota Vikings,New York Jets,3.0,0.5988917993982975,Minnesota Vikings,27,22
+12/4/2022,Philadelphia Eagles,Tennessee Titans,4.5,0.6481478658042675,Philadelphia Eagles,35,10
+12/4/2022,San Francisco 49ers,Miami Dolphins,5.0,0.659851372406505,San Francisco 49ers,33,17
+12/5/2022,Tampa Bay Buccaneers,New Orleans Saints,3.0,0.6037565859604312,Tampa Bay Buccaneers,17,16
+12/8/2022,Los Angeles Rams,Las Vegas Raiders,-6.5,0.30821228766791464,Las Vegas Raiders,17,16
+12/11/2022,Buffalo Bills,New York Jets,10.0,0.7884758238552757,Buffalo Bills,20,12
+12/11/2022,Cincinnati Bengals,Cleveland Browns,4.0,0.6308808545864736,Cincinnati Bengals,23,10
+12/11/2022,Dallas Cowboys,Houston Texans,17.0,0.9060595400435638,Dallas Cowboys,27,23
+12/11/2022,Denver Broncos,Kansas City Chiefs,-9.0,0.24262356631982784,Kansas City Chiefs,28,34
+12/11/2022,Detroit Lions,Minnesota Vikings,2.0,0.5713828884813456,Detroit Lions,34,23
+12/11/2022,Los Angeles Chargers,Miami Dolphins,-3.0,0.4000882321766796,Miami Dolphins,23,17
+12/11/2022,New York Giants,Philadelphia Eagles,-7.0,0.29143486835520416,Philadelphia Eagles,22,48
+12/11/2022,Pittsburgh Steelers,Baltimore Ravens,2.0,0.5734594255231852,Pittsburgh Steelers,14,16
+12/11/2022,San Francisco 49ers,Tampa Bay Buccaneers,3.5,0.6299378933567092,San Francisco 49ers,35,7
+12/11/2022,Seattle Seahawks,Carolina Panthers,4.0,0.6351957464401812,Seattle Seahawks,24,30
+12/11/2022,Tennessee Titans,Jacksonville Jaguars,3.0,0.6060966803885258,Tennessee Titans,22,36
+12/12/2022,Arizona Cardinals,New England Patriots,-2.5,0.42360068105398707,New England Patriots,13,27
+12/15/2022,Seattle Seahawks,San Francisco 49ers,-3.0,0.4050491031781825,San Francisco 49ers,13,21
+12/17/2022,Buffalo Bills,Miami Dolphins,7.0,0.7176266809208415,Buffalo Bills,32,29
+12/17/2022,Cleveland Browns,Baltimore Ravens,3.0,0.6015262758355095,Cleveland Browns,13,3
+12/17/2022,Minnesota Vikings,Indianapolis Colts,3.5,0.6178480422101476,Minnesota Vikings,39,36
+12/18/2022,Carolina Panthers,Pittsburgh Steelers,2.5,0.5914962244048284,Carolina Panthers,16,24
+12/18/2022,Chicago Bears,Philadelphia Eagles,-8.5,0.24938536360023092,Philadelphia Eagles,20,25
+12/18/2022,Denver Broncos,Arizona Cardinals,1.5,0.5626638829262063,Denver Broncos,24,15
+12/18/2022,Houston Texans,Kansas City Chiefs,-14.5,0.1335767948517502,Kansas City Chiefs,24,30
+12/18/2022,Jacksonville Jaguars,Dallas Cowboys,-4.0,0.37017592702710594,Dallas Cowboys,40,34
+12/18/2022,Las Vegas Raiders,New England Patriots,2.5,0.5847222559329485,Las Vegas Raiders,30,24
+12/18/2022,Los Angeles Chargers,Tennessee Titans,3.0,0.601987844975735,Los Angeles Chargers,17,14
+12/18/2022,New Orleans Saints,Atlanta Falcons,5.0,0.6609289974722083,New Orleans Saints,21,18
+12/18/2022,New York Jets,Detroit Lions,2.0,0.5669575103432722,New York Jets,17,20
+12/18/2022,Tampa Bay Buccaneers,Cincinnati Bengals,-3.5,0.38774288836610427,Cincinnati Bengals,23,34
+12/18/2022,Washington Commanders,New York Giants,4.0,0.6415977120720555,Washington Commanders,12,20
+12/19/2022,Green Bay Packers,Los Angeles Rams,7.5,0.7341296897420888,Green Bay Packers,24,12
+12/22/2022,New York Jets,Jacksonville Jaguars,2.5,0.5945047124272416,New York Jets,3,19
+12/24/2022,Baltimore Ravens,Atlanta Falcons,6.5,0.7113200875699754,Baltimore Ravens,17,9
+12/24/2022,Carolina Panthers,Detroit Lions,-2.5,0.425232085110254,Detroit Lions,37,23
+12/24/2022,Chicago Bears,Buffalo Bills,-8.0,0.2673420540994938,Buffalo Bills,13,35
+12/24/2022,Cleveland Browns,New Orleans Saints,3.0,0.6143516372870897,Cleveland Browns,10,17
+12/24/2022,Dallas Cowboys,Philadelphia Eagles,4.0,0.6306582701199743,Dallas Cowboys,40,34
+12/24/2022,Kansas City Chiefs,Seattle Seahawks,10.0,0.7870116656833086,Kansas City Chiefs,24,10
+12/24/2022,Minnesota Vikings,New York Giants,4.5,0.644643390932954,Minnesota Vikings,27,24
+12/24/2022,New England Patriots,Cincinnati Bengals,-3.0,0.41087077786569665,Cincinnati Bengals,18,22
+12/24/2022,Pittsburgh Steelers,Las Vegas Raiders,2.0,0.5749438411221406,Pittsburgh Steelers,13,10
+12/24/2022,San Francisco 49ers,Washington Commanders,6.5,0.7141447708933105,San Francisco 49ers,37,20
+12/24/2022,Tennessee Titans,Houston Texans,3.0,0.612035454708557,Tennessee Titans,14,19
+12/25/2022,Arizona Cardinals,Tampa Bay Buccaneers,-7.5,0.2853689341511246,Tampa Bay Buccaneers,16,19
+12/25/2022,Los Angeles Rams,Denver Broncos,-3.0,0.41776323760576256,Denver Broncos,51,14
+12/25/2022,Miami Dolphins,Green Bay Packers,3.5,0.6135661361186225,Miami Dolphins,20,26
+12/26/2022,Indianapolis Colts,Los Angeles Chargers,-3.5,0.3933446112107837,Los Angeles Chargers,3,20
+12/29/2022,Tennessee Titans,Dallas Cowboys,-14.0,0.1438415401734434,Dallas Cowboys,13,27
+1/1/2023,Atlanta Falcons,Arizona Cardinals,6.5,0.7088765260217477,Atlanta Falcons,20,19
+1/1/2023,Baltimore Ravens,Pittsburgh Steelers,1.0,0.54520281656734,Baltimore Ravens,13,16
+1/1/2023,Detroit Lions,Chicago Bears,4.5,0.6483838262356748,Detroit Lions,41,10
+1/1/2023,Green Bay Packers,Minnesota Vikings,3.5,0.6149984358044381,Green Bay Packers,41,17
+1/1/2023,Houston Texans,Jacksonville Jaguars,-3.5,0.39427890919398595,Jacksonville Jaguars,3,31
+1/1/2023,Kansas City Chiefs,Denver Broncos,12.5,0.8401164906035311,Kansas City Chiefs,27,24
+1/1/2023,Las Vegas Raiders,San Francisco 49ers,-10.0,0.22064302725176696,San Francisco 49ers,34,37
+1/1/2023,Los Angeles Chargers,Los Angeles Rams,6.5,0.7064688496217032,Los Angeles Chargers,31,10
+1/1/2023,New England Patriots,Miami Dolphins,3.0,0.6043189262008494,New England Patriots,23,21
+1/1/2023,New York Giants,Indianapolis Colts,5.5,0.682973603215243,New York Giants,38,10
+1/1/2023,Philadelphia Eagles,New Orleans Saints,5.0,0.6681594646402714,Philadelphia Eagles,10,20
+1/1/2023,Seattle Seahawks,New York Jets,-1.5,0.45917480359565993,New York Jets,23,6
+1/1/2023,Tampa Bay Buccaneers,Carolina Panthers,3.5,0.6149186124786776,Tampa Bay Buccaneers,30,24
+1/1/2023,Washington Commanders,Cleveland Browns,2.0,0.5720023894119652,Washington Commanders,10,24
+1/7/2023,Jacksonville Jaguars,Tennessee Titans,6.5,0.7147536187850664,Jacksonville Jaguars,20,16
+1/7/2023,Las Vegas Raiders,Kansas City Chiefs,-8.5,0.2518503064564796,Kansas City Chiefs,13,31
+1/8/2023,Atlanta Falcons,Tampa Bay Buccaneers,6.0,0.6930717119561522,Atlanta Falcons,30,17
+1/8/2023,Buffalo Bills,New England Patriots,8.0,0.7460579171784986,Buffalo Bills,35,23
+1/8/2023,Chicago Bears,Minnesota Vikings,-6.5,0.30598589127240194,Minnesota Vikings,13,29
+1/8/2023,Cincinnati Bengals,Baltimore Ravens,11.0,0.8129416552916431,Cincinnati Bengals,27,16
+1/8/2023,Denver Broncos,Los Angeles Chargers,6.5,0.6999664488455863,Denver Broncos,31,28
+1/8/2023,Green Bay Packers,Detroit Lions,4.0,0.6280548624331217,Green Bay Packers,16,20
+1/8/2023,Indianapolis Colts,Houston Texans,3.0,0.6033546477912697,Indianapolis Colts,31,32
+1/8/2023,Miami Dolphins,New York Jets,3.5,0.6243620426514874,Miami Dolphins,11,6
+1/8/2023,New Orleans Saints,Carolina Panthers,3.5,0.6183082468754565,New Orleans Saints,7,10
+1/8/2023,Philadelphia Eagles,New York Giants,17.0,0.9020248191085968,Philadelphia Eagles,22,16
+1/8/2023,Pittsburgh Steelers,Cleveland Browns,2.5,0.5901035593490711,Pittsburgh Steelers,28,14
+1/8/2023,San Francisco 49ers,Arizona Cardinals,14.5,0.8742123295891038,San Francisco 49ers,38,13
+1/8/2023,Seattle Seahawks,Los Angeles Rams,4.5,0.6472487955679334,Seattle Seahawks,19,16
+1/8/2023,Washington Commanders,Dallas Cowboys,-7.5,0.2787693242696874,Dallas Cowboys,26,6
+1/14/2023,Jacksonville Jaguars,Los Angeles Chargers,-2.5,0.4499872346958462,Los Angeles Chargers,31,30
+1/14/2023,San Francisco 49ers,Seattle Seahawks,9.5,0.7979900699001019,San Francisco 49ers,41,23
+1/15/2023,Buffalo Bills,Miami Dolphins,14.0,0.8735052859769068,Buffalo Bills,34,31
+1/15/2023,Cincinnati Bengals,Baltimore Ravens,8.0,0.7641356921083419,Cincinnati Bengals,24,17
+1/15/2023,Minnesota Vikings,New York Giants,2.5,0.602722360330024,Minnesota Vikings,24,31
+1/16/2023,Tampa Bay Buccaneers,Dallas Cowboys,-2.5,0.4441947914283392,Dallas Cowboys,14,31
+1/21/2023,Kansas City Chiefs,Jacksonville Jaguars,9.5,0.7857213478710527,Kansas City Chiefs,27,20
+1/21/2023,Philadelphia Eagles,New York Giants,8.0,0.7538922665308619,Philadelphia Eagles,38,7
+1/22/2023,Buffalo Bills,Cincinnati Bengals,6.0,0.7044544190846544,Buffalo Bills,10,27
+1/22/2023,San Francisco 49ers,Dallas Cowboys,3.5,0.6411236821690077,San Francisco 49ers,19,12
+1/29/2023,Kansas City Chiefs,Cincinnati Bengals,1.5,0.5729997269369169,Kansas City Chiefs,23,20
+1/29/2023,Philadelphia Eagles,San Francisco 49ers,2.5,0.6018094440083774,Philadelphia Eagles,31,7
+2/12/2023,Philadelphia Eagles,Kansas City Chiefs,1.0,0.45418831392498327,Kansas City Chiefs,35,38
+9/7/2023,Kansas City Chiefs,Detroit Lions,4.5,0.6399366713716143,Kansas City Chiefs,20,21
+9/10/2023,Atlanta Falcons,Carolina Panthers,3.5,0.620999422796531,Atlanta Falcons,24,10
+9/10/2023,Baltimore Ravens,Houston Texans,9.5,0.7766300824455281,Baltimore Ravens,25,9
+9/10/2023,Chicago Bears,Green Bay Packers,1.0,0.5418315434312841,Chicago Bears,20,38
+9/10/2023,Cleveland Browns,Cincinnati Bengals,-2.0,0.44128713470544445,Cincinnati Bengals,24,3
+9/10/2023,Denver Broncos,Las Vegas Raiders,3.5,0.6181650180747386,Denver Broncos,16,17
+9/10/2023,Indianapolis Colts,Jacksonville Jaguars,-4.5,0.3658670517405524,Jacksonville Jaguars,21,31
+9/10/2023,Los Angeles Chargers,Miami Dolphins,3.0,0.5963885016928738,Los Angeles Chargers,34,36
+9/10/2023,Minnesota Vikings,Tampa Bay Buccaneers,5.0,0.6599296690544821,Minnesota Vikings,17,20
+9/10/2023,New England Patriots,Philadelphia Eagles,-3.5,0.3971980148860079,Philadelphia Eagles,20,25
+9/10/2023,New Orleans Saints,Tennessee Titans,3.0,0.6042200807040482,New Orleans Saints,16,15
+9/10/2023,New York Giants,Dallas Cowboys,-3.5,0.3967867604963989,Dallas Cowboys,0,40
+9/10/2023,Pittsburgh Steelers,San Francisco 49ers,-2.0,0.44637584076787135,San Francisco 49ers,7,30
+9/10/2023,Seattle Seahawks,Los Angeles Rams,5.0,0.6599296690544821,Seattle Seahawks,13,30
+9/10/2023,Washington Commanders,Arizona Cardinals,7.0,0.7202757217853897,Washington Commanders,20,16
+9/11/2023,New York Jets,Buffalo Bills,-2.0,0.44298205421044046,Buffalo Bills,22,16
+9/14/2023,Philadelphia Eagles,Minnesota Vikings,6.0,0.6894855440717861,Philadelphia Eagles,34,28
+9/17/2023,Arizona Cardinals,New York Giants,-4.0,0.4040582684476596,New York Giants,28,31
+9/17/2023,Atlanta Falcons,Green Bay Packers,1.5,0.5570682477638178,Atlanta Falcons,25,24
+9/17/2023,Buffalo Bills,Las Vegas Raiders,8.0,0.7367117193739132,Buffalo Bills,38,10
+9/17/2023,Cincinnati Bengals,Baltimore Ravens,3.0,0.5826574707957781,Cincinnati Bengals,24,27
+9/17/2023,Dallas Cowboys,New York Jets,8.5,0.7697200046060565,Dallas Cowboys,30,10
+9/17/2023,Denver Broncos,Washington Commanders,3.5,0.6195694217750025,Denver Broncos,33,35
+9/17/2023,Detroit Lions,Seattle Seahawks,4.5,0.6533355222268593,Detroit Lions,31,37
+9/17/2023,Houston Texans,Indianapolis Colts,1.0,0.5406639666268241,Houston Texans,20,31
+9/17/2023,Jacksonville Jaguars,Kansas City Chiefs,-3.0,0.41287690504813984,Kansas City Chiefs,9,17
+9/17/2023,Los Angeles Rams,San Francisco 49ers,-7.5,0.2806641175811024,San Francisco 49ers,23,30
+9/17/2023,New England Patriots,Miami Dolphins,-2.5,0.42311830731886996,Miami Dolphins,17,24
+9/17/2023,Tampa Bay Buccaneers,Chicago Bears,2.5,0.5999332478736598,Tampa Bay Buccaneers,27,17
+9/17/2023,Tennessee Titans,Los Angeles Chargers,-2.5,0.428000149229009,Los Angeles Chargers,27,24
+9/18/2023,Carolina Panthers,New Orleans Saints,-3.0,0.4094331534370303,New Orleans Saints,17,20
+9/18/2023,Pittsburgh Steelers,Cleveland Browns,-2.0,0.42716891647787303,Cleveland Browns,26,22
+9/21/2023,San Francisco 49ers,New York Giants,10.0,0.7987213282429816,San Francisco 49ers,30,12
+9/24/2023,Arizona Cardinals,Dallas Cowboys,-13.0,0.15533181985653413,Dallas Cowboys,28,16
+9/24/2023,Baltimore Ravens,Indianapolis Colts,8.0,0.7456906158226236,Baltimore Ravens,19,22
+9/24/2023,Cleveland Browns,Tennessee Titans,3.5,0.6256396990385948,Cleveland Browns,27,3
+9/24/2023,Detroit Lions,Atlanta Falcons,3.0,0.5957475950239477,Detroit Lions,20,6
+9/24/2023,Green Bay Packers,New Orleans Saints,1.0,0.544943654091938,Green Bay Packers,18,17
+9/24/2023,Jacksonville Jaguars,Houston Texans,7.5,0.7352779423018726,Jacksonville Jaguars,17,37
+9/24/2023,Kansas City Chiefs,Chicago Bears,12.5,0.8389872701069124,Kansas City Chiefs,41,10
+9/24/2023,Las Vegas Raiders,Pittsburgh Steelers,2.5,0.5858038781172077,Las Vegas Raiders,18,23
+9/24/2023,Miami Dolphins,Denver Broncos,6.0,0.6900714621831322,Miami Dolphins,70,20
+9/24/2023,Minnesota Vikings,Los Angeles Chargers,1.0,0.5303284950155012,Minnesota Vikings,24,28
+9/24/2023,New York Jets,New England Patriots,-2.5,0.4349930226960477,New England Patriots,10,15
+9/24/2023,Seattle Seahawks,Carolina Panthers,5.0,0.6645754452144665,Seattle Seahawks,37,27
+9/24/2023,Washington Commanders,Buffalo Bills,-6.0,0.3214949403266024,Buffalo Bills,3,37
+9/25/2023,Cincinnati Bengals,Los Angeles Rams,2.0,0.5632146053431097,Cincinnati Bengals,19,16
+9/25/2023,Tampa Bay Buccaneers,Philadelphia Eagles,-5.0,0.35262975271981906,Philadelphia Eagles,11,25
+9/28/2023,Green Bay Packers,Detroit Lions,-1.5,0.4601053503723649,Detroit Lions,20,34
+10/1/2023,Buffalo Bills,Miami Dolphins,2.5,0.5785367051420752,Buffalo Bills,48,20
+10/1/2023,Carolina Panthers,Minnesota Vikings,-4.5,0.3634260280686286,Minnesota Vikings,13,21
+10/1/2023,Chicago Bears,Denver Broncos,-3.0,0.4101145345823139,Denver Broncos,28,31
+10/1/2023,Cleveland Browns,Baltimore Ravens,2.5,0.5957041583289032,Cleveland Browns,3,28
+10/1/2023,Dallas Cowboys,New England Patriots,6.0,0.6980373668467167,Dallas Cowboys,38,3
+10/1/2023,Houston Texans,Pittsburgh Steelers,-3.0,0.4160343226459306,Pittsburgh Steelers,30,6
+10/1/2023,Indianapolis Colts,Los Angeles Rams,1.0,0.5381096197076977,Indianapolis Colts,23,29
+10/1/2023,Jacksonville Jaguars,Atlanta Falcons,3.0,0.5007100090212545,Jacksonville Jaguars,23,7
+10/1/2023,Los Angeles Chargers,Las Vegas Raiders,6.0,0.691250850284099,Los Angeles Chargers,24,17
+10/1/2023,New Orleans Saints,Tampa Bay Buccaneers,3.5,0.6214381527613204,New Orleans Saints,9,26
+10/1/2023,New York Jets,Kansas City Chiefs,-8.5,0.25280768750734495,Kansas City Chiefs,20,23
+10/1/2023,Philadelphia Eagles,Washington Commanders,9.0,0.7723014596066893,Philadelphia Eagles,34,31
+10/1/2023,San Francisco 49ers,Arizona Cardinals,14.0,0.8642620845234578,San Francisco 49ers,35,16
+10/1/2023,Tennessee Titans,Cincinnati Bengals,-2.5,0.43111350281346456,Cincinnati Bengals,27,3
+10/2/2023,New York Giants,Seattle Seahawks,-1.5,0.4484940958271905,Seattle Seahawks,3,24
+10/5/2023,Washington Commanders,Chicago Bears,6.0,0.6926760339063628,Washington Commanders,20,40
+10/8/2023,Arizona Cardinals,Cincinnati Bengals,-3.0,0.4162499658829586,Cincinnati Bengals,20,34
+10/8/2023,Atlanta Falcons,Houston Texans,2.5,0.5846311374180302,Atlanta Falcons,21,19
+10/8/2023,Buffalo Bills,Jacksonville Jaguars,5.0,0.5732473081249252,Buffalo Bills,20,25
+10/8/2023,Denver Broncos,New York Jets,2.0,0.5691349214782784,Denver Broncos,21,31
+10/8/2023,Detroit Lions,Carolina Panthers,9.0,0.7708451672220745,Detroit Lions,42,24
+10/8/2023,Indianapolis Colts,Tennessee Titans,-2.5,0.42867062126266403,Tennessee Titans,23,16
+10/8/2023,Los Angeles Rams,Philadelphia Eagles,-3.5,0.3906233521018648,Philadelphia Eagles,14,23
+10/8/2023,Miami Dolphins,New York Giants,13.0,0.8501003528471393,Miami Dolphins,31,16
+10/8/2023,Minnesota Vikings,Kansas City Chiefs,-3.5,0.3851886871573247,Kansas City Chiefs,20,27
+10/8/2023,New England Patriots,New Orleans Saints,1.5,0.5568099950351673,New England Patriots,0,34
+10/8/2023,Pittsburgh Steelers,Baltimore Ravens,-4.5,0.3625734294003672,Baltimore Ravens,17,10
+10/8/2023,San Francisco 49ers,Dallas Cowboys,3.5,0.6143742209276539,San Francisco 49ers,42,10
+10/9/2023,Las Vegas Raiders,Green Bay Packers,2.0,0.5651235486888552,Las Vegas Raiders,17,13
+10/12/2023,Kansas City Chiefs,Denver Broncos,10.5,0.8030618312954737,Kansas City Chiefs,19,8
+10/15/2023,Atlanta Falcons,Washington Commanders,1.5,0.5612840943964404,Atlanta Falcons,16,24
+10/15/2023,Buffalo Bills,New York Giants,15.0,0.882827024639659,Buffalo Bills,14,9
+10/15/2023,Chicago Bears,Minnesota Vikings,-3.0,0.40977699022534986,Minnesota Vikings,13,19
+10/15/2023,Cincinnati Bengals,Seattle Seahawks,3.0,0.595564014502125,Cincinnati Bengals,17,13
+10/15/2023,Cleveland Browns,San Francisco 49ers,-9.5,0.23399955268839906,San Francisco 49ers,19,17
+10/15/2023,Houston Texans,New Orleans Saints,-2.5,0.4303544080041634,New Orleans Saints,20,13
+10/15/2023,Jacksonville Jaguars,Indianapolis Colts,4.0,0.6323174298129364,Jacksonville Jaguars,37,20
+10/15/2023,Las Vegas Raiders,New England Patriots,3.0,0.6084626493904475,Las Vegas Raiders,21,17
+10/15/2023,Los Angeles Rams,Arizona Cardinals,7.0,0.716166576695737,Los Angeles Rams,26,9
+10/15/2023,Miami Dolphins,Carolina Panthers,14.0,0.8639750003222963,Miami Dolphins,42,21
+10/15/2023,New York Jets,Philadelphia Eagles,-6.5,0.30657327402834617,Philadelphia Eagles,20,14
+10/15/2023,Tampa Bay Buccaneers,Detroit Lions,-3.0,0.41192496384363414,Detroit Lions,6,20
+10/15/2023,Tennessee Titans,Baltimore Ravens,-5.5,0.25247043775974637,Baltimore Ravens,16,24
+10/16/2023,Los Angeles Chargers,Dallas Cowboys,-1.0,0.46654930260332045,Dallas Cowboys,17,20
+10/19/2023,New Orleans Saints,Jacksonville Jaguars,2.5,0.5896723541751447,New Orleans Saints,24,31
+10/22/2023,Baltimore Ravens,Detroit Lions,3.0,0.5999990542331293,Baltimore Ravens,38,6
+10/22/2023,Chicago Bears,Las Vegas Raiders,-2.5,0.4335935799457586,Las Vegas Raiders,30,12
+10/22/2023,Denver Broncos,Green Bay Packers,1.5,0.548561612051699,Denver Broncos,19,17
+10/22/2023,Indianapolis Colts,Cleveland Browns,-3.5,0.3995321245346456,Cleveland Browns,38,39
+10/22/2023,Kansas City Chiefs,Los Angeles Chargers,5.5,0.6775684685447547,Kansas City Chiefs,31,17
+10/22/2023,Los Angeles Rams,Pittsburgh Steelers,3.5,0.620960089547761,Los Angeles Rams,17,24
+10/22/2023,New England Patriots,Buffalo Bills,-7.5,0.27225141329409547,Buffalo Bills,29,25
+10/22/2023,New York Giants,Washington Commanders,-3.0,0.41813408413467673,Washington Commanders,14,7
+10/22/2023,Philadelphia Eagles,Miami Dolphins,3.0,0.5918719666285862,Philadelphia Eagles,31,17
+10/22/2023,Seattle Seahawks,Arizona Cardinals,9.0,0.7697114431376971,Seattle Seahawks,20,10
+10/22/2023,Tampa Bay Buccaneers,Atlanta Falcons,3.0,0.611339116509685,Tampa Bay Buccaneers,13,16
+10/23/2023,Minnesota Vikings,San Francisco 49ers,-7.0,0.2904249154978642,San Francisco 49ers,22,17
+10/26/2023,Buffalo Bills,Tampa Bay Buccaneers,10.0,0.7921852638204994,Buffalo Bills,24,18
+10/29/2023,Arizona Cardinals,Baltimore Ravens,-9.5,0.22675831496412305,Baltimore Ravens,24,31
+10/29/2023,Carolina Panthers,Houston Texans,-3.5,0.38896082694795653,Houston Texans,15,13
+10/29/2023,Dallas Cowboys,Los Angeles Rams,7.0,0.7160640695757573,Dallas Cowboys,43,20
+10/29/2023,Denver Broncos,Kansas City Chiefs,-7.0,0.2847114652286061,Kansas City Chiefs,24,9
+10/29/2023,Green Bay Packers,Minnesota Vikings,-1.5,0.4595308267206044,Minnesota Vikings,10,24
+10/29/2023,Indianapolis Colts,New Orleans Saints,-2.0,0.4432497207063119,New Orleans Saints,27,38
+10/29/2023,Los Angeles Chargers,Chicago Bears,9.5,0.7747759991620454,Los Angeles Chargers,30,13
+10/29/2023,Miami Dolphins,New England Patriots,8.0,0.7480157308445172,Miami Dolphins,31,17
+10/29/2023,New York Giants,New York Jets,-3.0,0.4171066395441693,New York Jets,10,13
+10/29/2023,Pittsburgh Steelers,Jacksonville Jaguars,-2.5,0.4290691537422483,Jacksonville Jaguars,10,20
+10/29/2023,San Francisco 49ers,Cincinnati Bengals,4.0,0.6390184846869541,San Francisco 49ers,17,31
+10/29/2023,Seattle Seahawks,Cleveland Browns,4.0,0.6411816712822198,Seattle Seahawks,24,20
+10/29/2023,Tennessee Titans,Atlanta Falcons,-2.5,0.43805910232939355,Atlanta Falcons,28,23
+10/29/2023,Washington Commanders,Philadelphia Eagles,-7.0,0.29002573981459023,Philadelphia Eagles,31,38
+10/30/2023,Detroit Lions,Las Vegas Raiders,7.0,0.7190668183958605,Detroit Lions,26,14
+11/2/2023,Pittsburgh Steelers,Tennessee Titans,3.0,0.6076158461702675,Pittsburgh Steelers,20,16
+11/5/2023,Atlanta Falcons,Minnesota Vikings,3.5,0.6167246886483566,Atlanta Falcons,28,31
+11/5/2023,Baltimore Ravens,Seattle Seahawks,6.0,0.6913765992470539,Baltimore Ravens,37,3
+11/5/2023,Carolina Panthers,Indianapolis Colts,-1.5,0.4566481927358078,Indianapolis Colts,13,27
+11/5/2023,Cincinnati Bengals,Buffalo Bills,1.5,0.5478260716571645,Cincinnati Bengals,24,18
+11/5/2023,Cleveland Browns,Arizona Cardinals,13.0,0.850637603871068,Cleveland Browns,27,0
+11/5/2023,Green Bay Packers,Los Angeles Rams,3.5,0.6211574176679477,Green Bay Packers,20,3
+11/5/2023,Houston Texans,Tampa Bay Buccaneers,2.5,0.5969842833189012,Houston Texans,39,37
+11/5/2023,Kansas City Chiefs,Miami Dolphins,1.0,0.43446008875265696,Miami Dolphins,21,14
+11/5/2023,Las Vegas Raiders,New York Giants,1.5,0.5611916925504645,Las Vegas Raiders,30,6
+11/5/2023,New England Patriots,Washington Commanders,3.0,0.5998935135245314,New England Patriots,17,20
+11/5/2023,New Orleans Saints,Chicago Bears,9.0,0.7665803585727763,New Orleans Saints,24,17
+11/5/2023,Philadelphia Eagles,Dallas Cowboys,3.0,0.6012943606195441,Philadelphia Eagles,28,23
+11/6/2023,New York Jets,Los Angeles Chargers,-3.0,0.4156974749602641,Los Angeles Chargers,6,27
+11/9/2023,Chicago Bears,Carolina Panthers,3.5,0.6288923559924219,Chicago Bears,16,13
+11/12/2023,Arizona Cardinals,Atlanta Falcons,-2.0,0.4383589885808956,Atlanta Falcons,25,23
+11/12/2023,Baltimore Ravens,Cleveland Browns,6.0,0.7003889249926163,Baltimore Ravens,31,33
+11/12/2023,Cincinnati Bengals,Houston Texans,5.5,0.6733037189098793,Cincinnati Bengals,27,30
+11/12/2023,Dallas Cowboys,New York Giants,17.5,0.909728622052827,Dallas Cowboys,49,17
+11/12/2023,Jacksonville Jaguars,San Francisco 49ers,-3.0,0.41528666648277957,San Francisco 49ers,3,34
+11/12/2023,Las Vegas Raiders,New York Jets,-1.0,0.4841781914395351,New York Jets,16,12
+11/12/2023,Los Angeles Chargers,Detroit Lions,-2.5,0.4251754773746842,Detroit Lions,38,41
+11/12/2023,Minnesota Vikings,New Orleans Saints,-3.0,0.41440849639974825,New Orleans Saints,27,19
+11/12/2023,New England Patriots,Indianapolis Colts,-1.5,0.3597592651412083,Indianapolis Colts,6,10
+11/12/2023,Pittsburgh Steelers,Green Bay Packers,3.0,0.6069782165694615,Pittsburgh Steelers,23,19
+11/12/2023,Seattle Seahawks,Washington Commanders,6.0,0.6913903611735858,Seattle Seahawks,29,26
+11/12/2023,Tampa Bay Buccaneers,Tennessee Titans,2.5,0.5893346718270426,Tampa Bay Buccaneers,20,6
+11/13/2023,Buffalo Bills,Denver Broncos,7.5,0.7264362699011476,Buffalo Bills,22,24
+11/16/2023,Baltimore Ravens,Cincinnati Bengals,4.0,0.6347377600150735,Baltimore Ravens,34,20
+11/19/2023,Buffalo Bills,New York Jets,8.5,0.7570932534839231,Buffalo Bills,32,6
+11/19/2023,Carolina Panthers,Dallas Cowboys,-11.0,0.19785060666302443,Dallas Cowboys,10,33
+11/19/2023,Cleveland Browns,Pittsburgh Steelers,2.0,0.5810026424842559,Cleveland Browns,13,10
+11/19/2023,Denver Broncos,Minnesota Vikings,2.5,0.5839973995418384,Denver Broncos,21,20
+11/19/2023,Detroit Lions,Chicago Bears,8.0,0.7407555780496412,Detroit Lions,31,26
+11/19/2023,Green Bay Packers,Los Angeles Chargers,-3.0,0.41069267399602694,Los Angeles Chargers,23,20
+11/19/2023,Houston Texans,Arizona Cardinals,5.0,0.6647714630489646,Houston Texans,21,16
+11/19/2023,Jacksonville Jaguars,Tennessee Titans,6.5,0.7090604121209356,Jacksonville Jaguars,34,14
+11/19/2023,Los Angeles Rams,Seattle Seahawks,2.0,0.5679087854062168,Los Angeles Rams,17,16
+11/19/2023,Miami Dolphins,Las Vegas Raiders,14.0,0.8616724667510569,Miami Dolphins,20,13
+11/19/2023,San Francisco 49ers,Tampa Bay Buccaneers,13.5,0.8564933688029415,San Francisco 49ers,27,14
+11/19/2023,Washington Commanders,New York Giants,8.5,0.7605729597358426,Washington Commanders,19,31
+11/20/2023,Kansas City Chiefs,Philadelphia Eagles,2.5,0.5848069646268345,Kansas City Chiefs,17,21
+11/23/2023,Dallas Cowboys,Washington Commanders,13.0,0.8481991893288862,Dallas Cowboys,45,10
+11/23/2023,Detroit Lions,Green Bay Packers,8.5,0.7517713378977605,Detroit Lions,22,29
+11/23/2023,Seattle Seahawks,San Francisco 49ers,-7.0,0.29421404168549775,San Francisco 49ers,13,31
+11/24/2023,New York Jets,Miami Dolphins,-9.5,0.23272402090238595,Miami Dolphins,13,34
+11/26/2023,Arizona Cardinals,Los Angeles Rams,-3.0,0.41056141785561123,Los Angeles Rams,14,37
+11/26/2023,Atlanta Falcons,New Orleans Saints,-2.0,0.4450323346788079,New Orleans Saints,24,15
+11/26/2023,Cincinnati Bengals,Pittsburgh Steelers,-2.0,0.45091612256119007,Pittsburgh Steelers,10,16
+11/26/2023,Denver Broncos,Cleveland Browns,1.5,0.5591866348485374,Denver Broncos,29,12
+11/26/2023,Houston Texans,Jacksonville Jaguars,-1.5,0.45646562037826494,Jacksonville Jaguars,21,24
+11/26/2023,Indianapolis Colts,Tampa Bay Buccaneers,2.5,0.586042149118751,Indianapolis Colts,27,20
+11/26/2023,Las Vegas Raiders,Kansas City Chiefs,-9.0,0.24586389974962172,Kansas City Chiefs,17,31
+11/26/2023,Los Angeles Chargers,Baltimore Ravens,-3.0,0.4023596056010695,Baltimore Ravens,10,20
+11/26/2023,New York Giants,New England Patriots,-4.5,0.3722311274164948,New England Patriots,10,7
+11/26/2023,Philadelphia Eagles,Buffalo Bills,2.5,0.5836241435615815,Philadelphia Eagles,37,34
+11/26/2023,Tennessee Titans,Carolina Panthers,3.5,0.6261658530791399,Tennessee Titans,17,10
+11/27/2023,Minnesota Vikings,Chicago Bears,3.0,0.6064297842892247,Minnesota Vikings,10,12
+11/30/2023,Dallas Cowboys,Seattle Seahawks,9.5,0.7853086462075799,Dallas Cowboys,41,35
+12/3/2023,Green Bay Packers,Kansas City Chiefs,-6.0,0.32372505283430225,Kansas City Chiefs,27,19
+12/3/2023,Houston Texans,Denver Broncos,3.0,0.5967116588173796,Houston Texans,22,17
+12/3/2023,Los Angeles Rams,Cleveland Browns,3.5,0.6178812724640641,Los Angeles Rams,36,19
+12/3/2023,New England Patriots,Los Angeles Chargers,-4.5,0.367612739492864,Los Angeles Chargers,0,6
+12/3/2023,New Orleans Saints,Detroit Lions,-4.0,0.3810481990372974,Detroit Lions,28,33
+12/3/2023,New York Jets,Atlanta Falcons,-2.0,0.4465446563197676,Atlanta Falcons,8,13
+12/3/2023,Philadelphia Eagles,San Francisco 49ers,-3.0,0.4101145345823139,San Francisco 49ers,19,42
+12/3/2023,Pittsburgh Steelers,Arizona Cardinals,6.0,0.6971752772680423,Pittsburgh Steelers,10,24
+12/3/2023,Tampa Bay Buccaneers,Carolina Panthers,3.5,0.6266193458507788,Tampa Bay Buccaneers,14,10
+12/3/2023,Tennessee Titans,Indianapolis Colts,-1.0,0.47385986706188377,Indianapolis Colts,28,31
+12/3/2023,Washington Commanders,Miami Dolphins,-9.0,0.2374422612061272,Miami Dolphins,15,45
+12/4/2023,Jacksonville Jaguars,Cincinnati Bengals,10.0,0.7899048709023159,Jacksonville Jaguars,31,34
+12/7/2023,Pittsburgh Steelers,New England Patriots,5.0,0.6744154325263563,Pittsburgh Steelers,18,21
+12/10/2023,Atlanta Falcons,Tampa Bay Buccaneers,1.5,0.5586518131687682,Atlanta Falcons,25,29
+12/10/2023,Baltimore Ravens,Los Angeles Rams,7.5,0.7354362608008821,Baltimore Ravens,37,31
+12/10/2023,Chicago Bears,Detroit Lions,-3.0,0.40857783214949833,Detroit Lions,28,13
+12/10/2023,Cincinnati Bengals,Indianapolis Colts,3.0,0.598876305748171,Cincinnati Bengals,34,14
+12/10/2023,Cleveland Browns,Jacksonville Jaguars,2.0,0.5767768861832919,Cleveland Browns,31,27
+12/10/2023,Dallas Cowboys,Philadelphia Eagles,3.5,0.6199231355050885,Dallas Cowboys,33,13
+12/10/2023,Kansas City Chiefs,Buffalo Bills,2.0,0.564040907893159,Kansas City Chiefs,17,20
+12/10/2023,Las Vegas Raiders,Minnesota Vikings,-3.0,0.4134057390190082,Minnesota Vikings,0,3
+12/10/2023,Los Angeles Chargers,Denver Broncos,3.0,0.5988298236122155,Los Angeles Chargers,7,24
+12/10/2023,New Orleans Saints,Carolina Panthers,5.0,0.6698012766547481,New Orleans Saints,28,6
+12/10/2023,New York Jets,Houston Texans,-3.0,0.4130233207937811,Houston Texans,30,6
+12/10/2023,San Francisco 49ers,Seattle Seahawks,14.5,0.8737386409269824,San Francisco 49ers,28,16
+12/11/2023,Miami Dolphins,Tennessee Titans,13.5,0.8573502618855376,Miami Dolphins,27,28
+12/11/2023,New York Giants,Green Bay Packers,-5.5,0.3369486240500947,Green Bay Packers,24,22
+12/14/2023,Las Vegas Raiders,Los Angeles Chargers,3.0,0.6123820582572139,Las Vegas Raiders,63,21
+12/16/2023,Cincinnati Bengals,Minnesota Vikings,3.0,0.6037411558898923,Cincinnati Bengals,27,24
+12/16/2023,Detroit Lions,Denver Broncos,5.0,0.6539736783565298,Detroit Lions,42,17
+12/16/2023,Indianapolis Colts,Pittsburgh Steelers,1.0,0.5438831473589938,Indianapolis Colts,30,13
+12/17/2023,Arizona Cardinals,San Francisco 49ers,-11.5,0.18127467560961988,San Francisco 49ers,29,45
+12/17/2023,Buffalo Bills,Dallas Cowboys,2.5,0.5729233302889825,Buffalo Bills,31,10
+12/17/2023,Carolina Panthers,Atlanta Falcons,-2.5,0.4323786657001499,Atlanta Falcons,9,7
+12/17/2023,Cleveland Browns,Chicago Bears,3.0,0.6044422989215372,Cleveland Browns,20,17
+12/17/2023,Green Bay Packers,Tampa Bay Buccaneers,4.0,0.6354620007443413,Green Bay Packers,20,34
+12/17/2023,Jacksonville Jaguars,Baltimore Ravens,4.0,0.6262876677672022,Jacksonville Jaguars,7,23
+12/17/2023,Los Angeles Rams,Washington Commanders,6.5,0.7080657619389403,Los Angeles Rams,28,20
+12/17/2023,Miami Dolphins,New York Jets,7.0,0.7289183074656926,Miami Dolphins,30,0
+12/17/2023,New England Patriots,Kansas City Chiefs,-9.5,0.23629734607880792,Kansas City Chiefs,17,27
+12/17/2023,New Orleans Saints,New York Giants,6.0,0.6969542750173735,New Orleans Saints,24,6
+12/17/2023,Tennessee Titans,Houston Texans,3.0,0.6058096854357513,Tennessee Titans,16,19
+12/18/2023,Seattle Seahawks,Philadelphia Eagles,-4.0,0.3802989802393339,Philadelphia Eagles,20,17
+12/21/2023,Los Angeles Rams,New Orleans Saints,4.0,0.6341115452425519,Los Angeles Rams,30,22
+12/23/2023,Los Angeles Chargers,Buffalo Bills,-12.5,0.1664028200985353,Buffalo Bills,22,24
+12/23/2023,Pittsburgh Steelers,Cincinnati Bengals,-3.0,0.4136531628441225,Cincinnati Bengals,34,11
+12/24/2023,Atlanta Falcons,Indianapolis Colts,2.5,0.586057795850351,Atlanta Falcons,29,10
+12/24/2023,Carolina Panthers,Green Bay Packers,-3.5,0.39678957219034217,Green Bay Packers,30,33
+12/24/2023,Chicago Bears,Arizona Cardinals,4.5,0.6525449708552373,Chicago Bears,27,16
+12/24/2023,Denver Broncos,New England Patriots,7.0,0.7228631094869048,Denver Broncos,23,26
+12/24/2023,Houston Texans,Cleveland Browns,-3.0,0.417537205846763,Cleveland Browns,22,36
+12/24/2023,Miami Dolphins,Dallas Cowboys,1.5,0.5543481820688914,Miami Dolphins,22,20
+12/24/2023,Minnesota Vikings,Detroit Lions,-2.5,0.42500496207777566,Detroit Lions,24,30
+12/24/2023,New York Jets,Washington Commanders,3.0,0.6110597584684613,New York Jets,30,28
+12/24/2023,Tampa Bay Buccaneers,Jacksonville Jaguars,-2.0,0.4455109798631925,Jacksonville Jaguars,30,12
+12/24/2023,Tennessee Titans,Seattle Seahawks,-3.0,0.41646956432964705,Seattle Seahawks,17,20
+12/25/2023,Kansas City Chiefs,Las Vegas Raiders,11.0,0.8089832454284515,Kansas City Chiefs,14,20
+12/25/2023,Philadelphia Eagles,New York Giants,14.0,0.8612746884275864,Philadelphia Eagles,33,25
+12/25/2023,San Francisco 49ers,Baltimore Ravens,6.5,0.7038882821175021,San Francisco 49ers,19,33
+12/28/2023,Cleveland Browns,New York Jets,7.0,0.7249490197307747,Cleveland Browns,37,20
+12/30/2023,Dallas Cowboys,Detroit Lions,4.0,0.627614405513728,Dallas Cowboys,20,19
+12/31/2023,Baltimore Ravens,Miami Dolphins,3.0,0.5981190067744354,Baltimore Ravens,56,19
+12/31/2023,Buffalo Bills,New England Patriots,14.5,0.8724748623775014,Buffalo Bills,27,21
+12/31/2023,Chicago Bears,Atlanta Falcons,2.5,0.5904346708170596,Chicago Bears,37,17
+12/31/2023,Denver Broncos,Los Angeles Chargers,3.5,0.6279935543220955,Denver Broncos,16,9
+12/31/2023,Houston Texans,Tennessee Titans,5.0,0.658687735809096,Houston Texans,26,3
+12/31/2023,Indianapolis Colts,Las Vegas Raiders,3.5,0.6156555758210144,Indianapolis Colts,23,20
+12/31/2023,Jacksonville Jaguars,Carolina Panthers,3.5,0.6224211258764857,Jacksonville Jaguars,26,0
+12/31/2023,Kansas City Chiefs,Cincinnati Bengals,7.0,0.7153649846592945,Kansas City Chiefs,25,17
+12/31/2023,Minnesota Vikings,Green Bay Packers,1.0,0.5400545198236106,Minnesota Vikings,10,33
+12/31/2023,New York Giants,Los Angeles Rams,-6.0,0.3194105773122077,Los Angeles Rams,25,26
+12/31/2023,Philadelphia Eagles,Arizona Cardinals,12.5,0.834384211130768,Philadelphia Eagles,31,35
+12/31/2023,Seattle Seahawks,Pittsburgh Steelers,4.0,0.6329027128818143,Seattle Seahawks,23,30
+12/31/2023,Tampa Bay Buccaneers,New Orleans Saints,2.5,0.5897255518091012,Tampa Bay Buccaneers,13,23
+12/31/2023,Washington Commanders,San Francisco 49ers,-14.0,0.13830763808407692,San Francisco 49ers,10,27
+1/6/2024,Baltimore Ravens,Pittsburgh Steelers,-3.0,0.4303439716643572,Pittsburgh Steelers,10,17
+1/7/2024,Arizona Cardinals,Seattle Seahawks,-3.0,0.4085686202370149,Seattle Seahawks,20,21
+1/7/2024,Carolina Panthers,Tampa Bay Buccaneers,-4.5,0.3656718748811367,Tampa Bay Buccaneers,0,9
+1/7/2024,Cincinnati Bengals,Cleveland Browns,7.0,0.7189673212721199,Cincinnati Bengals,31,14
+1/7/2024,Detroit Lions,Minnesota Vikings,4.0,0.6346120086468278,Detroit Lions,30,20
+1/7/2024,Green Bay Packers,Chicago Bears,2.5,0.5825972100452658,Green Bay Packers,17,9
+1/7/2024,Indianapolis Colts,Houston Texans,-1.0,0.47224046531595565,Houston Texans,19,23
+1/7/2024,Las Vegas Raiders,Denver Broncos,3.5,0.6263957134246564,Las Vegas Raiders,27,14
+1/7/2024,Los Angeles Chargers,Kansas City Chiefs,3.5,0.6187011572744704,Los Angeles Chargers,12,13
+1/7/2024,Miami Dolphins,Buffalo Bills,-2.5,0.42488818995652267,Buffalo Bills,14,21
+1/7/2024,New England Patriots,New York Jets,2.0,0.5854108086917512,New England Patriots,3,17
+1/7/2024,New Orleans Saints,Atlanta Falcons,3.0,0.6082656781905618,New Orleans Saints,48,17
+1/7/2024,New York Giants,Philadelphia Eagles,-5.0,0.3552260210507442,Philadelphia Eagles,27,10
+1/7/2024,San Francisco 49ers,Los Angeles Rams,5.5,0.681138866525363,San Francisco 49ers,20,21
+1/7/2024,Tennessee Titans,Jacksonville Jaguars,-3.5,0.39828088347586577,Jacksonville Jaguars,28,20
+1/7/2024,Washington Commanders,Dallas Cowboys,-13.0,0.15718996899171478,Dallas Cowboys,10,38
+1/13/2024,Houston Texans,Cleveland Browns,-2.5,0.44584416012394085,Cleveland Browns,45,14
+1/13/2024,Kansas City Chiefs,Miami Dolphins,4.5,0.6688390410436375,Kansas City Chiefs,26,7
+1/14/2024,Dallas Cowboys,Green Bay Packers,7.0,0.7281028116403111,Dallas Cowboys,32,48
+1/14/2024,Detroit Lions,Los Angeles Rams,3.0,0.6164821361164091,Detroit Lions,24,23
+1/15/2024,Buffalo Bills,Pittsburgh Steelers,9.0,0.7880425509056161,Buffalo Bills,31,17
+1/15/2024,Tampa Bay Buccaneers,Philadelphia Eagles,-3.0,0.441985119770576,Philadelphia Eagles,32,9
+1/20/2024,Baltimore Ravens,Houston Texans,10.0,0.8024714249705888,Baltimore Ravens,34,10
+1/20/2024,San Francisco 49ers,Green Bay Packers,10.0,0.7972421312952228,San Francisco 49ers,24,21
+1/21/2024,Buffalo Bills,Kansas City Chiefs,2.5,0.6075249958495123,Buffalo Bills,24,27
+1/21/2024,Detroit Lions,Tampa Bay Buccaneers,6.0,0.7024442253791423,Detroit Lions,31,23
+1/28/2024,Baltimore Ravens,Kansas City Chiefs,4.5,0.6717480445471625,Baltimore Ravens,10,17
+1/28/2024,San Francisco 49ers,Detroit Lions,7.5,0.7390189849834761,San Francisco 49ers,34,31
+2/11/2024,Kansas City Chiefs,San Francisco 49ers,-2.0,0.3680338533769294,San Francisco 49ers,25,22
+9/5/2024,Kansas City Chiefs,Baltimore Ravens,3.0,0.5996922474718636,Kansas City Chiefs,27,20
+9/6/2024,Philadelphia Eagles,Green Bay Packers,2.0,0.46589578234753287,Green Bay Packers,34,29
+9/8/2024,Atlanta Falcons,Pittsburgh Steelers,3.5,0.6189756785943474,Atlanta Falcons,10,18
+9/8/2024,Buffalo Bills,Arizona Cardinals,6.5,0.701150901854472,Buffalo Bills,34,28
+9/8/2024,Chicago Bears,Tennessee Titans,4.0,0.6319179338236346,Chicago Bears,24,17
+9/8/2024,Cincinnati Bengals,New England Patriots,8.0,0.7433021853207888,Cincinnati Bengals,10,16
+9/8/2024,Cleveland Browns,Dallas Cowboys,2.5,0.5892722320856727,Cleveland Browns,17,33
+9/8/2024,Detroit Lions,Los Angeles Rams,4.5,0.6403324177903327,Detroit Lions,26,20
+9/8/2024,Indianapolis Colts,Houston Texans,-3.0,0.4092523997409883,Houston Texans,27,29
+9/8/2024,Los Angeles Chargers,Las Vegas Raiders,3.0,0.605451884668349,Los Angeles Chargers,22,10
+9/8/2024,Miami Dolphins,Jacksonville Jaguars,3.5,0.6132873662342445,Miami Dolphins,20,17
+9/8/2024,New Orleans Saints,Carolina Panthers,4.0,0.6343121767833647,New Orleans Saints,47,10
+9/8/2024,New York Giants,Minnesota Vikings,-1.5,0.46262824590464224,Minnesota Vikings,6,28
+9/8/2024,Seattle Seahawks,Denver Broncos,6.0,0.6909160177266886,Seattle Seahawks,26,20
+9/8/2024,Tampa Bay Buccaneers,Washington Commanders,3.5,0.6185704308985802,Tampa Bay Buccaneers,37,20
+9/9/2024,San Francisco 49ers,New York Jets,3.5,0.617759440620483,San Francisco 49ers,32,19
+9/12/2024,Miami Dolphins,Buffalo Bills,2.5,0.581714368693724,Miami Dolphins,10,31
+9/15/2024,Arizona Cardinals,Los Angeles Rams,1.0,0.5369151490518939,Arizona Cardinals,41,10
+9/15/2024,Baltimore Ravens,Las Vegas Raiders,8.5,0.757033942376981,Baltimore Ravens,23,26
+9/15/2024,Carolina Panthers,Los Angeles Chargers,-4.5,0.34872105023083727,Los Angeles Chargers,3,26
+9/15/2024,Dallas Cowboys,New Orleans Saints,6.5,0.6917877530903463,Dallas Cowboys,19,44
+9/15/2024,Denver Broncos,Pittsburgh Steelers,-2.5,0.4279807783112758,Pittsburgh Steelers,6,13
+9/15/2024,Detroit Lions,Tampa Bay Buccaneers,7.5,0.7193779366644301,Detroit Lions,16,20
+9/15/2024,Green Bay Packers,Indianapolis Colts,-2.5,0.4293413552467629,Indianapolis Colts,16,10
+9/15/2024,Houston Texans,Chicago Bears,6.0,0.6862988722273569,Houston Texans,19,13
+9/15/2024,Jacksonville Jaguars,Cleveland Browns,3.0,0.6108235322726793,Jacksonville Jaguars,13,18
+9/15/2024,Kansas City Chiefs,Cincinnati Bengals,6.5,0.7062091913788825,Kansas City Chiefs,26,25
+9/15/2024,Minnesota Vikings,San Francisco 49ers,-4.5,0.3699855748323895,San Francisco 49ers,23,17
+9/15/2024,New England Patriots,Seattle Seahawks,-3.0,0.4177853412570113,Seattle Seahawks,20,23
+9/15/2024,Tennessee Titans,New York Jets,-4.0,0.3875887280288852,New York Jets,17,24
+9/15/2024,Washington Commanders,New York Giants,1.5,0.5595370794190083,Washington Commanders,21,18
+9/16/2024,Philadelphia Eagles,Atlanta Falcons,5.5,0.6797881481323875,Philadelphia Eagles,21,22
+9/19/2024,New York Jets,New England Patriots,6.0,0.6913074771919163,New York Jets,24,3
+9/22/2024,Arizona Cardinals,Detroit Lions,-3.0,0.4127109771844917,Detroit Lions,13,20
+9/22/2024,Atlanta Falcons,Kansas City Chiefs,-3.5,0.39205083198555923,Kansas City Chiefs,17,22
+9/22/2024,Cleveland Browns,New York Giants,6.5,0.7103909311081731,Cleveland Browns,15,21
+9/22/2024,Dallas Cowboys,Baltimore Ravens,-1.5,0.45754266196206306,Baltimore Ravens,25,28
+9/22/2024,Indianapolis Colts,Chicago Bears,1.5,0.5538436931345243,Indianapolis Colts,21,16
+9/22/2024,Las Vegas Raiders,Carolina Panthers,5.5,0.6901811615804029,Las Vegas Raiders,22,36
+9/22/2024,Los Angeles Rams,San Francisco 49ers,-6.0,0.3141046175015004,San Francisco 49ers,27,24
+9/22/2024,Minnesota Vikings,Houston Texans,-2.0,0.4474425089160265,Houston Texans,34,7
+9/22/2024,New Orleans Saints,Philadelphia Eagles,2.5,0.5968883473714698,New Orleans Saints,12,15
+9/22/2024,Pittsburgh Steelers,Los Angeles Chargers,2.5,0.5890437448515526,Pittsburgh Steelers,20,10
+9/22/2024,Seattle Seahawks,Miami Dolphins,4.0,0.6409499553448341,Seattle Seahawks,24,3
+9/22/2024,Tampa Bay Buccaneers,Denver Broncos,6.0,0.6996267726107703,Tampa Bay Buccaneers,7,26
+9/22/2024,Tennessee Titans,Green Bay Packers,3.0,0.6044083038813063,Tennessee Titans,14,30
+9/23/2024,Buffalo Bills,Jacksonville Jaguars,4.0,0.6388964111026729,Buffalo Bills,47,10
+9/23/2024,Cincinnati Bengals,Washington Commanders,7.5,0.729136071356566,Cincinnati Bengals,33,38
+9/26/2024,New York Giants,Dallas Cowboys,-5.0,0.35145012248476937,Dallas Cowboys,15,20
+9/29/2024,Arizona Cardinals,Washington Commanders,3.5,0.6182902527540207,Arizona Cardinals,14,42
+9/29/2024,Atlanta Falcons,New Orleans Saints,2.5,0.5763277862464623,Atlanta Falcons,26,24
+9/29/2024,Baltimore Ravens,Buffalo Bills,2.5,0.5721276411431633,Baltimore Ravens,35,10
+9/29/2024,Carolina Panthers,Cincinnati Bengals,-4.5,0.35984858412716897,Cincinnati Bengals,24,34
+9/29/2024,Chicago Bears,Los Angeles Rams,3.0,0.6101661561863049,Chicago Bears,24,18
+9/29/2024,Green Bay Packers,Minnesota Vikings,2.5,0.5801963509418285,Green Bay Packers,29,31
+9/29/2024,Houston Texans,Jacksonville Jaguars,5.5,0.6793342593407219,Houston Texans,24,20
+9/29/2024,Indianapolis Colts,Pittsburgh Steelers,-2.5,0.4269777291423032,Pittsburgh Steelers,27,24
+9/29/2024,Las Vegas Raiders,Cleveland Browns,-2.5,0.433641100217051,Cleveland Browns,20,16
+9/29/2024,Los Angeles Chargers,Kansas City Chiefs,-7.0,0.3005593235906439,Kansas City Chiefs,10,17
+9/29/2024,New York Jets,Denver Broncos,8.0,0.7456194509544493,New York Jets,9,10
+9/29/2024,San Francisco 49ers,New England Patriots,10.5,0.8016550688999969,San Francisco 49ers,30,13
+9/29/2024,Tampa Bay Buccaneers,Philadelphia Eagles,-1.0,0.4765927325030282,Philadelphia Eagles,33,16
+9/30/2024,Detroit Lions,Seattle Seahawks,4.0,0.6267321826099453,Detroit Lions,42,29
+9/30/2024,Miami Dolphins,Tennessee Titans,2.5,0.5904658640963005,Miami Dolphins,12,31
+10/3/2024,Atlanta Falcons,Tampa Bay Buccaneers,2.5,0.5833382668649069,Atlanta Falcons,36,30
+10/6/2024,Chicago Bears,Carolina Panthers,4.0,0.6422153133325476,Chicago Bears,36,10
+10/6/2024,Cincinnati Bengals,Baltimore Ravens,-2.5,0.4228693050253235,Baltimore Ravens,38,41
+10/6/2024,Denver Broncos,Las Vegas Raiders,3.0,0.6121214189506677,Denver Broncos,34,18
+10/6/2024,Houston Texans,Buffalo Bills,1.0,0.5299710477608192,Houston Texans,23,20
+10/6/2024,Jacksonville Jaguars,Indianapolis Colts,3.5,0.6107352146967121,Jacksonville Jaguars,37,34
+10/6/2024,Los Angeles Rams,Green Bay Packers,-3.0,0.40177269345254535,Green Bay Packers,19,24
+10/6/2024,Minnesota Vikings,New York Jets,2.5,0.49400657787239644,New York Jets,23,17
+10/6/2024,New England Patriots,Miami Dolphins,-2.0,0.4533479379206631,Miami Dolphins,10,15
+10/6/2024,Pittsburgh Steelers,Dallas Cowboys,2.5,0.5906035585480902,Pittsburgh Steelers,17,20
+10/6/2024,San Francisco 49ers,Arizona Cardinals,7.0,0.7160353071907847,San Francisco 49ers,23,24
+10/6/2024,Seattle Seahawks,New York Giants,7.0,0.7215934918297809,Seattle Seahawks,20,29
+10/6/2024,Washington Commanders,Cleveland Browns,3.0,0.6073019663838588,Washington Commanders,34,13
+10/7/2024,Kansas City Chiefs,New Orleans Saints,5.5,0.6723510388722078,Kansas City Chiefs,26,13
+10/10/2024,Seattle Seahawks,San Francisco 49ers,-3.5,0.3929256523319727,San Francisco 49ers,24,36
+10/13/2024,Baltimore Ravens,Washington Commanders,7.0,0.7097430426720021,Baltimore Ravens,30,23
+10/13/2024,Carolina Panthers,Atlanta Falcons,-6.0,0.31584663855584716,Atlanta Falcons,20,38
+10/13/2024,Chicago Bears,Jacksonville Jaguars,-1.5,0.3693705861567847,Jacksonville Jaguars,35,16
+10/13/2024,Dallas Cowboys,Detroit Lions,-3.5,0.38692162104002714,Detroit Lions,9,47
+10/13/2024,Denver Broncos,Los Angeles Chargers,-3.0,0.4195080922715602,Los Angeles Chargers,16,23
+10/13/2024,Green Bay Packers,Arizona Cardinals,5.5,0.6761642459319651,Green Bay Packers,34,13
+10/13/2024,Las Vegas Raiders,Pittsburgh Steelers,-3.0,0.41403220408731195,Pittsburgh Steelers,13,32
+10/13/2024,New England Patriots,Houston Texans,-6.5,0.31246698789653116,Houston Texans,21,41
+10/13/2024,New Orleans Saints,Tampa Bay Buccaneers,-3.5,0.4021195756465655,Tampa Bay Buccaneers,27,51
+10/13/2024,New York Giants,Cincinnati Bengals,-4.0,0.3796172988961511,Cincinnati Bengals,7,17
+10/13/2024,Philadelphia Eagles,Cleveland Browns,8.5,0.7570600934494939,Philadelphia Eagles,20,16
+10/13/2024,Tennessee Titans,Indianapolis Colts,2.5,0.5871478112573263,Tennessee Titans,17,20
+10/14/2024,New York Jets,Buffalo Bills,-1.0,0.4758505178628596,Buffalo Bills,20,23
+10/17/2024,New Orleans Saints,Denver Broncos,-3.0,0.4151201052483593,Denver Broncos,10,33
+10/20/2024,Atlanta Falcons,Seattle Seahawks,3.0,0.5993543876341215,Atlanta Falcons,14,34
+10/20/2024,Buffalo Bills,Tennessee Titans,9.5,0.7815939035813917,Buffalo Bills,34,10
+10/20/2024,Cleveland Browns,Cincinnati Bengals,-5.5,0.3366343095353498,Cincinnati Bengals,14,21
+10/20/2024,Green Bay Packers,Houston Texans,3.0,0.6030304603937787,Green Bay Packers,24,22
+10/20/2024,Indianapolis Colts,Miami Dolphins,3.0,0.607794758389912,Indianapolis Colts,16,10
+10/20/2024,Jacksonville Jaguars,New England Patriots,7.0,0.6290881881113857,Jacksonville Jaguars,32,16
+10/20/2024,Los Angeles Rams,Las Vegas Raiders,7.0,0.716368551803064,Los Angeles Rams,20,15
+10/20/2024,Minnesota Vikings,Detroit Lions,1.0,0.534659889077154,Minnesota Vikings,29,31
+10/20/2024,New York Giants,Philadelphia Eagles,-3.0,0.4151642326225705,Philadelphia Eagles,3,28
+10/20/2024,Pittsburgh Steelers,New York Jets,-2.5,0.43292124257125164,New York Jets,37,15
+10/20/2024,San Francisco 49ers,Kansas City Chiefs,2.5,0.5822328692935715,San Francisco 49ers,18,28
+10/20/2024,Washington Commanders,Carolina Panthers,10.0,0.7911287480760967,Washington Commanders,40,7
+10/21/2024,Arizona Cardinals,Los Angeles Chargers,-1.0,0.4706888493379668,Los Angeles Chargers,17,15
+10/21/2024,Tampa Bay Buccaneers,Baltimore Ravens,-4.0,0.37549807273964303,Baltimore Ravens,31,41
+10/24/2024,Los Angeles Rams,Minnesota Vikings,-3.0,0.4034160822721333,Minnesota Vikings,30,20
+10/27/2024,Cincinnati Bengals,Philadelphia Eagles,2.5,0.5845592286903906,Cincinnati Bengals,17,37
+10/27/2024,Cleveland Browns,Baltimore Ravens,-7.5,0.2760274166742225,Baltimore Ravens,29,24
+10/27/2024,Denver Broncos,Carolina Panthers,13.0,0.8526856849226375,Denver Broncos,28,14
+10/27/2024,Detroit Lions,Tennessee Titans,12.0,0.8315948265344834,Detroit Lions,52,14
+10/27/2024,Houston Texans,Indianapolis Colts,4.5,0.6449213744275805,Houston Texans,23,20
+10/27/2024,Jacksonville Jaguars,Green Bay Packers,-3.5,0.38554039305833937,Green Bay Packers,27,30
+10/27/2024,Las Vegas Raiders,Kansas City Chiefs,-8.5,0.2525369885250546,Kansas City Chiefs,20,27
+10/27/2024,Los Angeles Chargers,New Orleans Saints,7.0,0.7243307053919953,Los Angeles Chargers,26,8
+10/27/2024,Miami Dolphins,Arizona Cardinals,4.0,0.6296436523939798,Miami Dolphins,27,28
+10/27/2024,New England Patriots,New York Jets,-7.0,0.29332421820860327,New York Jets,25,22
+10/27/2024,San Francisco 49ers,Dallas Cowboys,5.5,0.6797600684542635,San Francisco 49ers,30,24
+10/27/2024,Seattle Seahawks,Buffalo Bills,-3.0,0.4094615038163626,Buffalo Bills,10,31
+10/27/2024,Tampa Bay Buccaneers,Atlanta Falcons,-1.5,0.45865212847371445,Atlanta Falcons,26,31
+10/27/2024,Washington Commanders,Chicago Bears,1.5,0.5576772232733076,Washington Commanders,18,15
+10/28/2024,Pittsburgh Steelers,New York Giants,6.0,0.7004891906449704,Pittsburgh Steelers,26,18
+10/31/2024,New York Jets,Houston Texans,2.5,0.5814846631176871,New York Jets,21,13
+11/3/2024,Arizona Cardinals,Chicago Bears,1.5,0.5462926212352631,Arizona Cardinals,29,9
+11/3/2024,Atlanta Falcons,Dallas Cowboys,3.0,0.600727744227358,Atlanta Falcons,27,21
+11/3/2024,Baltimore Ravens,Denver Broncos,9.0,0.7631305661473304,Baltimore Ravens,41,10
+11/3/2024,Buffalo Bills,Miami Dolphins,6.0,0.6914291385681856,Buffalo Bills,30,27
+11/3/2024,Carolina Panthers,New Orleans Saints,-7.0,0.29557583503829726,New Orleans Saints,23,22
+11/3/2024,Cincinnati Bengals,Las Vegas Raiders,7.5,0.7322118525396462,Cincinnati Bengals,41,24
+11/3/2024,Cleveland Browns,Los Angeles Chargers,-2.0,0.44195583375732184,Los Angeles Chargers,10,27
+11/3/2024,Green Bay Packers,Detroit Lions,-2.5,0.4180189097862156,Detroit Lions,14,24
+11/3/2024,Minnesota Vikings,Indianapolis Colts,6.0,0.6889210103491678,Minnesota Vikings,21,13
+11/3/2024,New York Giants,Washington Commanders,-4.0,0.3712606050457353,Washington Commanders,22,27
+11/3/2024,Philadelphia Eagles,Jacksonville Jaguars,7.5,0.7311315275967325,Philadelphia Eagles,28,23
+11/3/2024,Seattle Seahawks,Los Angeles Rams,-1.5,0.45212966917415903,Los Angeles Rams,20,26
+11/3/2024,Tennessee Titans,New England Patriots,3.5,0.6217257045993503,Tennessee Titans,20,17
+11/4/2024,Kansas City Chiefs,Tampa Bay Buccaneers,9.0,0.7659071853755139,Kansas City Chiefs,30,24
+11/7/2024,Baltimore Ravens,Cincinnati Bengals,6.0,0.6864604208186063,Baltimore Ravens,35,34
+11/10/2024,Arizona Cardinals,New York Jets,-2.0,0.44572172967384727,New York Jets,31,6
+11/10/2024,Carolina Panthers,New York Giants,-6.5,0.2294800836515486,New York Giants,20,17
+11/10/2024,Chicago Bears,New England Patriots,6.0,0.7004024591925255,Chicago Bears,3,19
+11/10/2024,Dallas Cowboys,Philadelphia Eagles,-7.0,0.2899007987592572,Philadelphia Eagles,6,34
+11/10/2024,Houston Texans,Detroit Lions,-4.0,0.37033861269409696,Detroit Lions,23,26
+11/10/2024,Indianapolis Colts,Buffalo Bills,-4.5,0.3601977990647284,Buffalo Bills,20,30
+11/10/2024,Jacksonville Jaguars,Minnesota Vikings,-7.0,0.2970679856273251,Minnesota Vikings,7,12
+11/10/2024,Kansas City Chiefs,Denver Broncos,7.0,0.7196586557821565,Kansas City Chiefs,16,14
+11/10/2024,Los Angeles Chargers,Tennessee Titans,8.0,0.7500503627158657,Los Angeles Chargers,27,17
+11/10/2024,New Orleans Saints,Atlanta Falcons,-3.5,0.38568416520257903,Atlanta Falcons,20,17
+11/10/2024,Tampa Bay Buccaneers,San Francisco 49ers,-6.5,0.3037660309998407,San Francisco 49ers,20,23
+11/10/2024,Washington Commanders,Pittsburgh Steelers,2.0,0.5717906501267317,Washington Commanders,27,28
+11/11/2024,Los Angeles Rams,Miami Dolphins,2.0,0.570230886864173,Los Angeles Rams,15,23
+11/14/2024,Philadelphia Eagles,Washington Commanders,4.0,0.6328250546700253,Philadelphia Eagles,26,18
+11/17/2024,Buffalo Bills,Kansas City Chiefs,2.5,0.5867816023842202,Buffalo Bills,30,21
+11/17/2024,Chicago Bears,Green Bay Packers,-6.0,0.32525958715768055,Green Bay Packers,19,20
+11/17/2024,Denver Broncos,Atlanta Falcons,2.0,0.5700850403731791,Denver Broncos,38,6
+11/17/2024,Detroit Lions,Jacksonville Jaguars,13.5,0.8567029524806792,Detroit Lions,52,6
+11/17/2024,Los Angeles Chargers,Cincinnati Bengals,1.0,0.5402889874244863,Los Angeles Chargers,34,27
+11/17/2024,Miami Dolphins,Las Vegas Raiders,7.5,0.7348351875521459,Miami Dolphins,34,19
+11/17/2024,New England Patriots,Los Angeles Rams,-4.0,0.3806977126069123,Los Angeles Rams,22,28
+11/17/2024,New Orleans Saints,Cleveland Browns,-1.0,0.4742077872793563,Cleveland Browns,35,14
+11/17/2024,New York Jets,Indianapolis Colts,4.0,0.6301343684934844,New York Jets,27,28
+11/17/2024,Pittsburgh Steelers,Baltimore Ravens,-3.0,0.4101677259029525,Baltimore Ravens,18,16
+11/17/2024,San Francisco 49ers,Seattle Seahawks,6.0,0.6893085202587608,San Francisco 49ers,17,20
+11/17/2024,Tennessee Titans,Minnesota Vikings,-6.0,0.3202281488145906,Minnesota Vikings,13,23
+11/18/2024,Dallas Cowboys,Houston Texans,-7.0,0.29151478709998624,Houston Texans,10,34
+11/21/2024,Cleveland Browns,Pittsburgh Steelers,-3.5,0.3944791714642569,Pittsburgh Steelers,24,19
+11/24/2024,Carolina Panthers,Kansas City Chiefs,-10.5,0.2080419216870129,Kansas City Chiefs,27,30
+11/24/2024,Chicago Bears,Minnesota Vikings,-3.0,0.4137377796366466,Minnesota Vikings,27,30
+11/24/2024,Green Bay Packers,San Francisco 49ers,6.0,0.690052026757015,Green Bay Packers,38,10
+11/24/2024,Houston Texans,Tennessee Titans,8.0,0.7510443747652804,Houston Texans,27,32
+11/24/2024,Indianapolis Colts,Detroit Lions,-7.0,0.2828161387515853,Detroit Lions,6,24
+11/24/2024,Las Vegas Raiders,Denver Broncos,-5.5,0.3313016029419085,Denver Broncos,19,29
+11/24/2024,Los Angeles Rams,Philadelphia Eagles,-3.0,0.40277277929955646,Philadelphia Eagles,20,37
+11/24/2024,Miami Dolphins,New England Patriots,7.5,0.7295975648001584,Miami Dolphins,34,15
+11/24/2024,New York Giants,Tampa Bay Buccaneers,-6.0,0.3227528333508447,Tampa Bay Buccaneers,7,30
+11/24/2024,Seattle Seahawks,Arizona Cardinals,-1.0,0.4695948718512504,Arizona Cardinals,16,6
+11/24/2024,Washington Commanders,Dallas Cowboys,10.5,0.8063705033026247,Washington Commanders,26,34
+11/25/2024,Los Angeles Chargers,Baltimore Ravens,-3.0,0.4088746809816988,Baltimore Ravens,23,30
+11/28/2024,Dallas Cowboys,New York Giants,4.0,0.637655410520523,Dallas Cowboys,27,20
+11/28/2024,Detroit Lions,Chicago Bears,10.0,0.795865544649403,Detroit Lions,23,20
+11/28/2024,Green Bay Packers,Miami Dolphins,3.5,0.6133332548735042,Green Bay Packers,30,17
+11/29/2024,Kansas City Chiefs,Las Vegas Raiders,13.5,0.8567900270524229,Kansas City Chiefs,19,17
+12/1/2024,Atlanta Falcons,Los Angeles Chargers,-1.0,0.4644343728316665,Los Angeles Chargers,13,17
+12/1/2024,Baltimore Ravens,Philadelphia Eagles,3.0,0.5928325897912294,Baltimore Ravens,19,24
+12/1/2024,Buffalo Bills,San Francisco 49ers,6.5,0.7105320402252112,Buffalo Bills,35,10
+12/1/2024,Carolina Panthers,Tampa Bay Buccaneers,-6.5,0.3051007117470526,Tampa Bay Buccaneers,23,26
+12/1/2024,Cincinnati Bengals,Pittsburgh Steelers,3.0,0.5975382125183478,Cincinnati Bengals,38,44
+12/1/2024,Jacksonville Jaguars,Houston Texans,-3.0,0.4069650818985838,Houston Texans,20,23
+12/1/2024,Minnesota Vikings,Arizona Cardinals,3.5,0.614585344484958,Minnesota Vikings,23,22
+12/1/2024,New England Patriots,Indianapolis Colts,-2.5,0.4338031027299199,Indianapolis Colts,24,25
+12/1/2024,New Orleans Saints,Los Angeles Rams,-2.5,0.42303959388229456,Los Angeles Rams,14,21
+12/1/2024,New York Jets,Seattle Seahawks,1.5,0.552834739474022,New York Jets,21,26
+12/1/2024,Washington Commanders,Tennessee Titans,6.0,0.6925082889620772,Washington Commanders,42,19
+12/2/2024,Denver Broncos,Cleveland Browns,6.5,0.7098725583407656,Denver Broncos,41,32
+12/5/2024,Detroit Lions,Green Bay Packers,3.5,0.615041467489598,Detroit Lions,34,31
+12/8/2024,Arizona Cardinals,Seattle Seahawks,3.0,0.6054798923029964,Arizona Cardinals,18,30
+12/8/2024,Kansas City Chiefs,Los Angeles Chargers,4.5,0.6454535645126738,Kansas City Chiefs,19,17
+12/8/2024,Los Angeles Rams,Buffalo Bills,-3.5,0.38520083832166774,Buffalo Bills,44,42
+12/8/2024,Miami Dolphins,New York Jets,6.5,0.7068759959581106,Miami Dolphins,32,26
+12/8/2024,Minnesota Vikings,Atlanta Falcons,6.0,0.6926431118008984,Minnesota Vikings,42,21
+12/8/2024,New York Giants,New Orleans Saints,-5.5,0.3367410285785619,New Orleans Saints,11,14
+12/8/2024,Philadelphia Eagles,Carolina Panthers,14.0,0.8640128951558858,Philadelphia Eagles,22,16
+12/8/2024,Pittsburgh Steelers,Cleveland Browns,6.0,0.6946714660144333,Pittsburgh Steelers,27,14
+12/8/2024,San Francisco 49ers,Chicago Bears,3.0,0.6023776209223909,San Francisco 49ers,38,13
+12/8/2024,Tampa Bay Buccaneers,Las Vegas Raiders,6.5,0.7063940644612714,Tampa Bay Buccaneers,28,13
+12/8/2024,Tennessee Titans,Jacksonville Jaguars,3.0,0.6079023772303511,Tennessee Titans,6,10
+12/9/2024,Dallas Cowboys,Cincinnati Bengals,-4.5,0.3599985164148326,Cincinnati Bengals,20,27
+12/12/2024,San Francisco 49ers,Los Angeles Rams,3.0,0.5968640330778449,San Francisco 49ers,6,12
+12/15/2024,Arizona Cardinals,New England Patriots,6.0,0.6908803286275372,Arizona Cardinals,30,17
+12/15/2024,Carolina Panthers,Dallas Cowboys,2.5,0.5922390833041911,Carolina Panthers,14,30
+12/15/2024,Cleveland Browns,Kansas City Chiefs,-4.0,0.3796870379412931,Kansas City Chiefs,7,21
+12/15/2024,Denver Broncos,Indianapolis Colts,4.5,0.6521114677616503,Denver Broncos,31,13
+12/15/2024,Detroit Lions,Buffalo Bills,2.0,0.5645620296034931,Detroit Lions,42,48
+12/15/2024,Houston Texans,Miami Dolphins,2.5,0.5828987377069229,Houston Texans,20,12
+12/15/2024,Jacksonville Jaguars,New York Jets,-3.5,0.3972906746805866,New York Jets,25,32
+12/15/2024,Los Angeles Chargers,Tampa Bay Buccaneers,3.0,0.5987305173832134,Los Angeles Chargers,17,40
+12/15/2024,New Orleans Saints,Washington Commanders,-7.5,0.2841956002706628,Washington Commanders,19,20
+12/15/2024,New York Giants,Baltimore Ravens,-17.0,0.1027754366523135,Baltimore Ravens,14,35
+12/15/2024,Philadelphia Eagles,Pittsburgh Steelers,5.5,0.680785383712893,Philadelphia Eagles,27,13
+12/15/2024,Seattle Seahawks,Green Bay Packers,-3.0,0.4093679334376959,Green Bay Packers,13,30
+12/15/2024,Tennessee Titans,Cincinnati Bengals,-6.0,0.3181735827341348,Cincinnati Bengals,27,37
+12/16/2024,Las Vegas Raiders,Atlanta Falcons,-6.0,0.32352997258331784,Atlanta Falcons,9,15
+12/16/2024,Minnesota Vikings,Chicago Bears,7.0,0.7239488771436559,Minnesota Vikings,30,12
+12/19/2024,Los Angeles Chargers,Denver Broncos,2.5,0.5802234869544486,Los Angeles Chargers,34,27
+12/21/2024,Baltimore Ravens,Pittsburgh Steelers,7.0,0.7179485493811594,Baltimore Ravens,34,17
+12/21/2024,Kansas City Chiefs,Houston Texans,3.5,0.6173017590142361,Kansas City Chiefs,27,19
+12/22/2024,Atlanta Falcons,New York Giants,9.5,0.7772859526890261,Atlanta Falcons,34,7
+12/22/2024,Buffalo Bills,New England Patriots,14.0,0.8624053286366751,Buffalo Bills,24,21
+12/22/2024,Carolina Panthers,Arizona Cardinals,-5.5,0.33251918759597693,Arizona Cardinals,36,30
+12/22/2024,Chicago Bears,Detroit Lions,-7.0,0.28482730129375317,Detroit Lions,17,34
+12/22/2024,Cincinnati Bengals,Cleveland Browns,10.0,0.7897184711615527,Cincinnati Bengals,24,6
+12/22/2024,Dallas Cowboys,Tampa Bay Buccaneers,-4.5,0.35904062302248096,Tampa Bay Buccaneers,26,24
+12/22/2024,Indianapolis Colts,Tennessee Titans,4.0,0.6335148264458959,Indianapolis Colts,38,30
+12/22/2024,Las Vegas Raiders,Jacksonville Jaguars,2.5,0.5899567656253911,Las Vegas Raiders,19,14
+12/22/2024,Miami Dolphins,San Francisco 49ers,-1.5,0.46602764097860144,San Francisco 49ers,29,17
+12/22/2024,New York Jets,Los Angeles Rams,-3.0,0.40730190840817954,Los Angeles Rams,9,19
+12/22/2024,Seattle Seahawks,Minnesota Vikings,-2.5,0.425550966350448,Minnesota Vikings,24,27
+12/22/2024,Washington Commanders,Philadelphia Eagles,-4.0,0.3760069353161984,Philadelphia Eagles,36,33
+12/23/2024,Green Bay Packers,New Orleans Saints,14.0,0.8625722242140113,Green Bay Packers,34,0
+12/25/2024,Houston Texans,Baltimore Ravens,-6.5,0.306916773954045,Baltimore Ravens,2,31
+12/25/2024,Pittsburgh Steelers,Kansas City Chiefs,-2.0,0.4380760744774235,Kansas City Chiefs,10,29
+12/26/2024,Chicago Bears,Seattle Seahawks,-4.5,0.3622541976375663,Seattle Seahawks,3,6
+12/28/2024,Buffalo Bills,New York Jets,10.0,0.7909257016536861,Buffalo Bills,40,14
+12/28/2024,Cincinnati Bengals,Denver Broncos,3.0,0.5930165628988238,Cincinnati Bengals,30,24
+12/28/2024,Los Angeles Rams,Arizona Cardinals,6.5,0.7023216393411573,Los Angeles Rams,13,9
+12/28/2024,New England Patriots,Los Angeles Chargers,-6.0,0.3239625697197975,Los Angeles Chargers,7,40
+12/29/2024,Cleveland Browns,Miami Dolphins,-3.0,0.4162651129830388,Miami Dolphins,3,20
+12/29/2024,Jacksonville Jaguars,Tennessee Titans,1.0,0.5432772784969147,Jacksonville Jaguars,20,13
+12/29/2024,Minnesota Vikings,Green Bay Packers,1.0,0.5312097649176467,Minnesota Vikings,27,25
+12/29/2024,New Orleans Saints,Las Vegas Raiders,-1.5,0.46685355674665513,Las Vegas Raiders,10,25
+12/29/2024,New York Giants,Indianapolis Colts,-7.5,0.2817004640503253,Indianapolis Colts,45,33
+12/29/2024,Philadelphia Eagles,Dallas Cowboys,7.5,0.7345026004218392,Philadelphia Eagles,41,7
+12/29/2024,Tampa Bay Buccaneers,Carolina Panthers,10.0,0.79113504748695,Tampa Bay Buccaneers,48,14
+12/29/2024,Washington Commanders,Atlanta Falcons,3.5,0.6189362641973166,Washington Commanders,30,24
+12/30/2024,San Francisco 49ers,Detroit Lions,-4.0,0.3699230682066019,Detroit Lions,34,40
+1/4/2025,Baltimore Ravens,Cleveland Browns,20.0,0.9340501806545866,Baltimore Ravens,35,10
+1/5/2025,Arizona Cardinals,San Francisco 49ers,5.0,0.6637168539162569,Arizona Cardinals,47,24
+1/5/2025,Atlanta Falcons,Carolina Panthers,8.0,0.7425524758398797,Atlanta Falcons,38,44
+1/5/2025,Dallas Cowboys,Washington Commanders,-7.0,0.29385743588875163,Washington Commanders,19,23
+1/5/2025,Denver Broncos,Kansas City Chiefs,11.0,0.8084717152648401,Denver Broncos,38,0
+1/5/2025,Detroit Lions,Minnesota Vikings,3.0,0.5898330171677636,Detroit Lions,31,9
+1/5/2025,Green Bay Packers,Chicago Bears,10.0,0.7972740910259167,Green Bay Packers,22,24
+1/5/2025,Indianapolis Colts,Jacksonville Jaguars,3.5,0.6129041993876088,Indianapolis Colts,26,23
+1/5/2025,Las Vegas Raiders,Los Angeles Chargers,-7.0,0.296563799812167,Los Angeles Chargers,20,34
+1/5/2025,Los Angeles Rams,Seattle Seahawks,-7.5,0.2901926630744368,Seattle Seahawks,25,30
+1/5/2025,New England Patriots,Buffalo Bills,-3.5,0.39142249987872746,Buffalo Bills,23,16
+1/5/2025,New York Jets,Miami Dolphins,2.0,0.569736534721028,New York Jets,32,20
+1/5/2025,Philadelphia Eagles,New York Giants,3.0,0.6189200027679185,Philadelphia Eagles,20,13
+1/5/2025,Pittsburgh Steelers,Cincinnati Bengals,-2.5,0.4183206247490477,Cincinnati Bengals,17,19
+1/5/2025,Tampa Bay Buccaneers,New Orleans Saints,14.5,0.8737386409269824,Tampa Bay Buccaneers,27,19
+1/5/2025,Tennessee Titans,Houston Texans,2.5,0.5911122365111008,Tennessee Titans,14,23
+1/11/2025,Houston Texans,Los Angeles Chargers,-2.5,0.44665480513081135,Los Angeles Chargers,32,12
+1/12/2025,Baltimore Ravens,Pittsburgh Steelers,9.0,0.7886227150081966,Baltimore Ravens,28,14
+1/12/2025,Buffalo Bills,Denver Broncos,7.5,0.7401657228684126,Buffalo Bills,31,7
+1/12/2025,Philadelphia Eagles,Green Bay Packers,5.5,0.6938774846737361,Philadelphia Eagles,22,10
+1/12/2025,Tampa Bay Buccaneers,Washington Commanders,3.0,0.6204293445867486,Tampa Bay Buccaneers,20,23
+1/13/2025,Los Angeles Rams,Minnesota Vikings,-2.5,0.34923471518440524,Minnesota Vikings,27,9
+1/18/2025,Detroit Lions,Washington Commanders,8.0,0.7523409635595726,Detroit Lions,31,45
+1/18/2025,Kansas City Chiefs,Houston Texans,9.5,0.7926173822852931,Kansas City Chiefs,23,14
+1/19/2025,Buffalo Bills,Baltimore Ravens,-1.5,0.468994717018237,Baltimore Ravens,27,25
+1/19/2025,Philadelphia Eagles,Los Angeles Rams,7.0,0.7360324917920754,Philadelphia Eagles,28,22
+1/26/2025,Kansas City Chiefs,Buffalo Bills,1.0,0.5525680456583272,Kansas City Chiefs,32,29
+1/26/2025,Philadelphia Eagles,Washington Commanders,6.0,0.7075831809729725,Philadelphia Eagles,55,23
+2/9/2025,Philadelphia Eagles,Kansas City Chiefs,-1.0,0.4029153993524317,Kansas City Chiefs,40,22
+9/4/2025,Philadelphia Eagles,Dallas Cowboys,8.5,0.7511416697889298,Philadelphia Eagles,24,20
+9/5/2025,Los Angeles Chargers,Kansas City Chiefs,-3.0,0.3176209954224822,Kansas City Chiefs,27,21
+9/7/2025,Atlanta Falcons,Tampa Bay Buccaneers,1.0,0.5371367307375265,Atlanta Falcons,20,23
+9/7/2025,Buffalo Bills,Baltimore Ravens,-1.5,0.454524268382546,Baltimore Ravens,41,40
+9/7/2025,Cleveland Browns,Cincinnati Bengals,-5.0,0.3496220759489828,Cincinnati Bengals,16,17
+9/7/2025,Denver Broncos,Tennessee Titans,9.0,0.765976561790207,Denver Broncos,20,12
+9/7/2025,Green Bay Packers,Detroit Lions,1.0,0.5371367307375265,Green Bay Packers,27,13
+9/7/2025,Indianapolis Colts,Miami Dolphins,0.0,0.5057142323285294,Indianapolis Colts,33,8
+9/7/2025,Jacksonville Jaguars,Carolina Panthers,3.5,0.6153225466371741,Jacksonville Jaguars,26,10
+9/7/2025,Los Angeles Rams,Houston Texans,3.0,0.6025756183541481,Los Angeles Rams,14,9
+9/7/2025,New England Patriots,Las Vegas Raiders,2.5,0.5867752072640087,New England Patriots,13,20
+9/7/2025,New Orleans Saints,Arizona Cardinals,-6.5,0.3107188110891644,Arizona Cardinals,13,20
+9/7/2025,New York Jets,Pittsburgh Steelers,-2.5,0.4336094199005455,Pittsburgh Steelers,32,34
+9/7/2025,Seattle Seahawks,San Francisco 49ers,-2.0,0.44510256755368705,San Francisco 49ers,13,17
+9/7/2025,Washington Commanders,New York Giants,6.0,0.6883420779323333,Washington Commanders,21,6
+9/8/2025,Chicago Bears,Minnesota Vikings,-1.5,0.46049352783120484,Minnesota Vikings,24,27
+9/11/2025,Green Bay Packers,Washington Commanders,3.5,0.6138080022627905,Green Bay Packers,27,18
+9/14/2025,Arizona Cardinals,Carolina Panthers,7.0,0.7254899835175264,Arizona Cardinals,27,22
+9/14/2025,Baltimore Ravens,Cleveland Browns,11.5,0.8171519886539851,Baltimore Ravens,41,17
+9/14/2025,Cincinnati Bengals,Jacksonville Jaguars,3.0,0.5907667759427835,Cincinnati Bengals,31,27
+9/14/2025,Dallas Cowboys,New York Giants,5.5,0.6803838822199132,Dallas Cowboys,40,37
+9/14/2025,Detroit Lions,Chicago Bears,6.5,0.6965402041748993,Detroit Lions,52,21
+9/14/2025,Indianapolis Colts,Denver Broncos,-1.0,0.48536585345282895,Denver Broncos,29,28
+9/14/2025,Kansas City Chiefs,Philadelphia Eagles,-1.0,0.4684464383407717,Philadelphia Eagles,17,20
+9/14/2025,Miami Dolphins,New England Patriots,2.0,0.563128782255606,Miami Dolphins,27,33
+9/14/2025,Minnesota Vikings,Atlanta Falcons,3.0,0.604918123338363,Minnesota Vikings,6,22
+9/14/2025,New Orleans Saints,San Francisco 49ers,-3.0,0.41060186083614375,San Francisco 49ers,21,26
+9/14/2025,New York Jets,Buffalo Bills,-6.0,0.3203774916608855,Buffalo Bills,10,30
+9/14/2025,Pittsburgh Steelers,Seattle Seahawks,3.0,0.6086072133036712,Pittsburgh Steelers,17,31
+9/14/2025,Tennessee Titans,Los Angeles Rams,-5.5,0.3344225267327039,Los Angeles Rams,19,33
+9/15/2025,Houston Texans,Tampa Bay Buccaneers,2.5,0.5842138987770948,Houston Texans,19,20
+9/15/2025,Las Vegas Raiders,Los Angeles Chargers,-3.5,0.3962458948077278,Los Angeles Chargers,9,20
+9/18/2025,Buffalo Bills,Miami Dolphins,12.0,0.8316781511678197,Buffalo Bills,31,21
+9/21/2025,Carolina Panthers,Atlanta Falcons,-4.5,0.359525171411785,Atlanta Falcons,30,0
+9/21/2025,Chicago Bears,Dallas Cowboys,-1.0,0.4625393466839294,Dallas Cowboys,31,14
+9/21/2025,Cleveland Browns,Green Bay Packers,-7.5,0.27595243720045953,Green Bay Packers,13,10
+9/21/2025,Jacksonville Jaguars,Houston Texans,1.0,0.5449469243204603,Jacksonville Jaguars,17,10
+9/21/2025,Los Angeles Chargers,Denver Broncos,3.0,0.6052452731980259,Los Angeles Chargers,23,20
+9/21/2025,Minnesota Vikings,Cincinnati Bengals,3.0,0.5999617649667105,Minnesota Vikings,48,10
+9/21/2025,New England Patriots,Pittsburgh Steelers,-1.5,0.46267014997396,Pittsburgh Steelers,14,21
+9/21/2025,New York Giants,Kansas City Chiefs,-6.0,0.3219488268935584,Kansas City Chiefs,9,22
+9/21/2025,Philadelphia Eagles,Los Angeles Rams,3.0,0.5989756000633283,Philadelphia Eagles,33,26
+9/21/2025,San Francisco 49ers,Arizona Cardinals,2.0,0.5693947797874884,San Francisco 49ers,16,15
+9/21/2025,Seattle Seahawks,New Orleans Saints,7.0,0.7225940442913904,Seattle Seahawks,44,13
+9/21/2025,Tampa Bay Buccaneers,New York Jets,6.5,0.7094068243222668,Tampa Bay Buccaneers,29,27
+9/21/2025,Tennessee Titans,Indianapolis Colts,-4.5,0.3565946472644483,Indianapolis Colts,20,41
+9/21/2025,Washington Commanders,Las Vegas Raiders,3.0,0.6052452731980259,Washington Commanders,41,24
+9/22/2025,Baltimore Ravens,Detroit Lions,4.0,0.6267445227820371,Baltimore Ravens,30,38
+9/25/2025,Arizona Cardinals,Seattle Seahawks,-1.5,0.4559943411136941,Seattle Seahawks,20,23
+9/28/2025,Atlanta Falcons,Washington Commanders,1.5,0.5493281435246096,Atlanta Falcons,34,27
+9/28/2025,Buffalo Bills,New Orleans Saints,15.5,0.8859764150036046,Buffalo Bills,31,19
+9/28/2025,Detroit Lions,Cleveland Browns,10.0,0.792730584456741,Detroit Lions,34,10
+9/28/2025,Houston Texans,Tennessee Titans,7.0,0.7235561708157828,Houston Texans,26,0
+9/28/2025,Kansas City Chiefs,Baltimore Ravens,-2.5,0.42312259921775797,Baltimore Ravens,37,20
+9/28/2025,Las Vegas Raiders,Chicago Bears,0.0,0.5043731529494888,Las Vegas Raiders,24,25
+9/28/2025,Los Angeles Rams,Indianapolis Colts,3.5,0.6073407851368072,Los Angeles Rams,27,20
+9/28/2025,New England Patriots,Carolina Panthers,5.0,0.6598000487411427,New England Patriots,42,13
+9/28/2025,New York Giants,Los Angeles Chargers,-6.5,0.30341893906705725,Los Angeles Chargers,21,18
+9/28/2025,Pittsburgh Steelers,Minnesota Vikings,-2.5,0.3314066486400763,Minnesota Vikings,24,21
+9/28/2025,San Francisco 49ers,Jacksonville Jaguars,3.5,0.6144568692905079,San Francisco 49ers,21,26
+9/28/2025,Tampa Bay Buccaneers,Philadelphia Eagles,-3.5,0.3964878865428474,Philadelphia Eagles,25,31
+9/29/2025,Denver Broncos,Cincinnati Bengals,7.5,0.7340701735518786,Denver Broncos,28,3
+9/29/2025,Miami Dolphins,New York Jets,2.5,0.58371604389397,Miami Dolphins,27,21
+10/2/2025,Los Angeles Rams,San Francisco 49ers,9.0,0.7658816921337596,Los Angeles Rams,23,26
+10/5/2025,Arizona Cardinals,Tennessee Titans,7.5,0.7388451932687154,Arizona Cardinals,21,22
+10/5/2025,Baltimore Ravens,Houston Texans,-1.0,0.47723284130265314,Houston Texans,10,44
+10/5/2025,Buffalo Bills,New England Patriots,9.0,0.7644636461744538,Buffalo Bills,20,23
+10/5/2025,Carolina Panthers,Miami Dolphins,-1.0,0.4780999634576039,Miami Dolphins,27,24
+10/5/2025,Cincinnati Bengals,Detroit Lions,-10.5,0.200598161542491,Detroit Lions,24,37
+10/5/2025,Cleveland Browns,Minnesota Vikings,-3.5,0.3046861363679962,Minnesota Vikings,17,21
+10/5/2025,Indianapolis Colts,Las Vegas Raiders,7.0,0.719974084728165,Indianapolis Colts,40,6
+10/5/2025,Los Angeles Chargers,Washington Commanders,3.0,0.6000147062948789,Los Angeles Chargers,10,27
+10/5/2025,New Orleans Saints,New York Giants,2.0,0.5696828130077465,New Orleans Saints,26,14
+10/5/2025,New York Jets,Dallas Cowboys,-1.5,0.45532173212715576,Dallas Cowboys,22,37
+10/5/2025,Philadelphia Eagles,Denver Broncos,4.0,0.6318277502973548,Philadelphia Eagles,17,21
+10/5/2025,Seattle Seahawks,Tampa Bay Buccaneers,3.5,0.6225003487453571,Seattle Seahawks,35,38
+10/6/2025,Jacksonville Jaguars,Kansas City Chiefs,-3.5,0.3969444721484028,Kansas City Chiefs,31,28
+10/9/2025,New York Giants,Philadelphia Eagles,-8.0,0.26922104331558927,Philadelphia Eagles,34,17
+10/12/2025,Baltimore Ravens,Los Angeles Rams,-7.0,0.29220369264163837,Los Angeles Rams,3,17
+10/12/2025,Carolina Panthers,Dallas Cowboys,-3.0,0.4080537154796032,Dallas Cowboys,30,27
+10/12/2025,Green Bay Packers,Cincinnati Bengals,14.0,0.8648364306056737,Green Bay Packers,27,18
+10/12/2025,Indianapolis Colts,Arizona Cardinals,9.5,0.7797738680328201,Indianapolis Colts,31,27
+10/12/2025,Jacksonville Jaguars,Seattle Seahawks,0.0,0.5036153778518548,Jacksonville Jaguars,12,20
+10/12/2025,Las Vegas Raiders,Tennessee Titans,4.0,0.6352555260922921,Las Vegas Raiders,20,10
+10/12/2025,Miami Dolphins,Los Angeles Chargers,-4.0,0.3793190853032337,Los Angeles Chargers,27,29
+10/12/2025,New Orleans Saints,New England Patriots,-3.5,0.38955671902197747,New England Patriots,19,25
+10/12/2025,New York Jets,Denver Broncos,-7.0,0.21474486764143996,Denver Broncos,11,13
+10/12/2025,Pittsburgh Steelers,Cleveland Browns,6.0,0.6981723711960665,Pittsburgh Steelers,23,9
+10/12/2025,Tampa Bay Buccaneers,San Francisco 49ers,3.0,0.5993945164955844,Tampa Bay Buccaneers,30,19
+10/13/2025,Atlanta Falcons,Buffalo Bills,-4.0,0.3726730988944557,Buffalo Bills,24,14
+10/13/2025,Kansas City Chiefs,Detroit Lions,2.5,0.5750208660202151,Kansas City Chiefs,30,17
+10/14/2025,Washington Commanders,Chicago Bears,5.5,0.6764556099622041,Washington Commanders,24,25
+10/17/2025,Cincinnati Bengals,Pittsburgh Steelers,-5.5,0.3295698023469992,Pittsburgh Steelers,33,31
+10/19/2025,Arizona Cardinals,Green Bay Packers,-7.0,0.2938306695734857,Green Bay Packers,23,27
+10/19/2025,Chicago Bears,New Orleans Saints,4.0,0.6339047463564594,Chicago Bears,26,14
+10/19/2025,Cleveland Browns,Miami Dolphins,2.5,0.5892438544126162,Cleveland Browns,31,6
+10/19/2025,Dallas Cowboys,Washington Commanders,1.0,0.5294017572081969,Dallas Cowboys,44,22
+10/19/2025,Denver Broncos,New York Giants,7.5,0.7342658512065944,Denver Broncos,33,32
+10/19/2025,Jacksonville Jaguars,Los Angeles Rams,-3.0,0.3176908945041331,Los Angeles Rams,7,35
+10/19/2025,Kansas City Chiefs,Las Vegas Raiders,12.0,0.8315278947098043,Kansas City Chiefs,31,0
+10/19/2025,Los Angeles Chargers,Indianapolis Colts,3.0,0.5967053117533638,Los Angeles Chargers,24,38
+10/19/2025,Minnesota Vikings,Philadelphia Eagles,-1.5,0.4634570034056149,Philadelphia Eagles,22,28
+10/19/2025,New York Jets,Carolina Panthers,-1.0,0.4738920276428248,Carolina Panthers,6,13
+10/19/2025,Tennessee Titans,New England Patriots,-7.0,0.2892868246169011,New England Patriots,13,31
+10/20/2025,Detroit Lions,Tampa Bay Buccaneers,6.0,0.6876019921082479,Detroit Lions,24,9
+10/20/2025,San Francisco 49ers,Atlanta Falcons,2.0,0.568181411077517,San Francisco 49ers,20,10
+10/21/2025,Seattle Seahawks,Houston Texans,3.0,0.6054210700652327,Seattle Seahawks,27,19
+10/24/2025,Los Angeles Chargers,Minnesota Vikings,3.5,0.6126405595518003,Los Angeles Chargers,37,10
+10/26/2025,Atlanta Falcons,Miami Dolphins,7.0,0.7181865410268462,Atlanta Falcons,10,34
+10/26/2025,Baltimore Ravens,Chicago Bears,2.5,0.5812206655884344,Baltimore Ravens,30,16
+10/26/2025,Carolina Panthers,Buffalo Bills,-7.0,0.29394869111972516,Buffalo Bills,9,40
+10/26/2025,Cincinnati Bengals,New York Jets,6.5,0.6983391577980693,Cincinnati Bengals,38,39
+10/26/2025,Denver Broncos,Dallas Cowboys,3.5,0.613030079388821,Denver Broncos,44,24
+10/26/2025,Houston Texans,San Francisco 49ers,2.0,0.5777448256909061,Houston Texans,26,15
+10/26/2025,Indianapolis Colts,Tennessee Titans,14.5,0.8728123989266131,Indianapolis Colts,38,14
+10/26/2025,New England Patriots,Cleveland Browns,7.0,0.7236001469590941,New England Patriots,32,13
+10/26/2025,New Orleans Saints,Tampa Bay Buccaneers,-3.5,0.3914106204539635,Tampa Bay Buccaneers,3,23
+10/26/2025,Philadelphia Eagles,New York Giants,7.0,0.7166073503903857,Philadelphia Eagles,38,20
+10/27/2025,Pittsburgh Steelers,Green Bay Packers,-3.0,0.4108459384254272,Green Bay Packers,25,35
+10/28/2025,Kansas City Chiefs,Washington Commanders,11.0,0.8101087211172809,Kansas City Chiefs,28,7
+10/31/2025,Miami Dolphins,Baltimore Ravens,-7.5,0.28394101279078654,Baltimore Ravens,6,28
+11/2/2025,Buffalo Bills,Kansas City Chiefs,-1.5,0.44903437213633596,Kansas City Chiefs,28,21
+11/2/2025,Cincinnati Bengals,Chicago Bears,-2.5,0.4161158897337133,Chicago Bears,42,47
+11/2/2025,Detroit Lions,Minnesota Vikings,9.5,0.7770310809706295,Detroit Lions,24,27
+11/2/2025,Green Bay Packers,Carolina Panthers,13.0,0.8485480192096915,Green Bay Packers,13,16
+11/2/2025,Houston Texans,Denver Broncos,2.5,0.5902879133423213,Houston Texans,15,18
+11/2/2025,Las Vegas Raiders,Jacksonville Jaguars,-2.5,0.4234997573732164,Jacksonville Jaguars,29,30
+11/2/2025,Los Angeles Rams,New Orleans Saints,14.0,0.8643191645130589,Los Angeles Rams,34,10
+11/2/2025,New England Patriots,Atlanta Falcons,5.0,0.6720944142324878,New England Patriots,24,23
+11/2/2025,New York Giants,San Francisco 49ers,-2.5,0.42527650580733817,San Francisco 49ers,24,34
+11/2/2025,Pittsburgh Steelers,Indianapolis Colts,-3.0,0.40128853861537256,Indianapolis Colts,27,20
+11/2/2025,Tennessee Titans,Los Angeles Chargers,-9.5,0.22992424644434217,Los Angeles Chargers,20,27
+11/3/2025,Washington Commanders,Seattle Seahawks,-3.0,0.40179436182977885,Seattle Seahawks,14,38
+11/4/2025,Dallas Cowboys,Arizona Cardinals,3.0,0.597206100324942,Dallas Cowboys,17,27
+11/7/2025,Denver Broncos,Las Vegas Raiders,7.0,0.7242095156736896,Denver Broncos,10,7
+11/9/2025,Carolina Panthers,New Orleans Saints,5.5,0.6834348912282133,Carolina Panthers,7,17
+11/9/2025,Chicago Bears,New York Giants,4.5,0.6479947483567318,Chicago Bears,24,20
+11/9/2025,Houston Texans,Jacksonville Jaguars,0.0,0.5226269264491199,Houston Texans,36,29
+11/9/2025,Indianapolis Colts,Atlanta Falcons,6.5,0.6177190963632039,Indianapolis Colts,31,25
+11/9/2025,Miami Dolphins,Buffalo Bills,-9.5,0.22650037429115213,Buffalo Bills,30,13
+11/9/2025,Minnesota Vikings,Baltimore Ravens,-4.0,0.3785684232563886,Baltimore Ravens,19,27
+11/9/2025,New York Jets,Cleveland Browns,-1.5,0.4665449131793312,Cleveland Browns,27,20
+11/9/2025,San Francisco 49ers,Los Angeles Rams,-6.0,0.3140547200617959,Los Angeles Rams,26,42
+11/9/2025,Seattle Seahawks,Arizona Cardinals,7.0,0.7187457261479008,Seattle Seahawks,44,22
+11/9/2025,Tampa Bay Buccaneers,New England Patriots,2.5,0.5802206257207542,Tampa Bay Buccaneers,23,28
+11/9/2025,Washington Commanders,Detroit Lions,-8.0,0.260703536492917,Detroit Lions,22,44
+11/10/2025,Los Angeles Chargers,Pittsburgh Steelers,2.5,0.5858572250446975,Los Angeles Chargers,25,10
+11/11/2025,Green Bay Packers,Philadelphia Eagles,1.0,0.5397530274103872,Green Bay Packers,7,10
+11/14/2025,New England Patriots,New York Jets,13.0,0.8484417436975591,New England Patriots,27,14
+11/16/2025,Arizona Cardinals,San Francisco 49ers,-3.5,0.39381340911307283,San Francisco 49ers,22,41
+11/16/2025,Atlanta Falcons,Carolina Panthers,4.0,0.6338176611333256,Atlanta Falcons,27,30
+11/16/2025,Buffalo Bills,Tampa Bay Buccaneers,6.0,0.687249240380098,Buffalo Bills,44,32
+11/16/2025,Cleveland Browns,Baltimore Ravens,-9.0,0.24896166376595558,Baltimore Ravens,16,23
+11/16/2025,Denver Broncos,Kansas City Chiefs,-4.0,0.3792735314345336,Kansas City Chiefs,22,19
+11/16/2025,Jacksonville Jaguars,Los Angeles Chargers,-3.0,0.4056002714164872,Los Angeles Chargers,35,6
+11/16/2025,Los Angeles Rams,Seattle Seahawks,3.0,0.6006377389895728,Los Angeles Rams,21,19
+11/16/2025,Miami Dolphins,Washington Commanders,2.5,0.49263134115604834,Washington Commanders,16,13
+11/16/2025,Minnesota Vikings,Chicago Bears,3.0,0.594888770080646,Minnesota Vikings,17,19
+11/16/2025,New York Giants,Green Bay Packers,-7.0,0.2956161236841212,Green Bay Packers,20,27
+11/16/2025,Pittsburgh Steelers,Cincinnati Bengals,5.5,0.6738406540319866,Pittsburgh Steelers,34,12
+11/16/2025,Tennessee Titans,Houston Texans,-6.0,0.3206724737980201,Houston Texans,13,16
+11/17/2025,Philadelphia Eagles,Detroit Lions,3.0,0.5975227017206143,Philadelphia Eagles,16,9
+11/18/2025,Las Vegas Raiders,Dallas Cowboys,-3.5,0.38668555552617945,Dallas Cowboys,16,33
+11/21/2025,Houston Texans,Buffalo Bills,-6.0,0.32355820473823105,Buffalo Bills,23,19
+11/23/2025,Arizona Cardinals,Jacksonville Jaguars,-2.5,0.4231877189865931,Jacksonville Jaguars,24,27
+11/23/2025,Baltimore Ravens,New York Jets,14.0,0.8630538680489215,Baltimore Ravens,23,10
+11/23/2025,Chicago Bears,Pittsburgh Steelers,2.5,0.5855940200299737,Chicago Bears,31,28
+11/23/2025,Cincinnati Bengals,New England Patriots,-7.5,0.27218519645927797,New England Patriots,20,26
+11/23/2025,Dallas Cowboys,Philadelphia Eagles,-3.0,0.40918365232093484,Philadelphia Eagles,24,21
+11/23/2025,Detroit Lions,New York Giants,13.0,0.8445021587198938,Detroit Lions,34,27
+11/23/2025,Green Bay Packers,Minnesota Vikings,6.5,0.7096170940912109,Green Bay Packers,23,6
+11/23/2025,Kansas City Chiefs,Indianapolis Colts,3.0,0.5992178120651612,Kansas City Chiefs,23,20
+11/23/2025,Las Vegas Raiders,Cleveland Browns,4.0,0.6369655835810808,Las Vegas Raiders,10,24
+11/23/2025,New Orleans Saints,Atlanta Falcons,2.0,0.5739713429429735,New Orleans Saints,10,24
+11/23/2025,Tennessee Titans,Seattle Seahawks,-12.0,0.17678227678349512,Seattle Seahawks,24,30
+11/24/2025,Los Angeles Rams,Tampa Bay Buccaneers,7.0,0.7195598677384032,Los Angeles Rams,34,7
+11/25/2025,San Francisco 49ers,Carolina Panthers,7.5,0.7282577242676954,San Francisco 49ers,20,9
+11/27/2025,Dallas Cowboys,Kansas City Chiefs,-3.0,0.4028475288057823,Kansas City Chiefs,31,28
+11/27/2025,Detroit Lions,Green Bay Packers,3.0,0.5992487904399916,Detroit Lions,24,31
+11/28/2025,Baltimore Ravens,Cincinnati Bengals,7.5,0.7318041008289221,Baltimore Ravens,14,32
+11/28/2025,Philadelphia Eagles,Chicago Bears,7.0,0.7188683847800438,Philadelphia Eagles,15,24
+11/30/2025,Carolina Panthers,Los Angeles Rams,-10.0,0.2129755861949192,Los Angeles Rams,31,28
+11/30/2025,Cleveland Browns,San Francisco 49ers,-5.0,0.35897416105268554,San Francisco 49ers,8,26
+11/30/2025,Indianapolis Colts,Houston Texans,3.0,0.6027272521023088,Indianapolis Colts,16,20
+11/30/2025,Los Angeles Chargers,Las Vegas Raiders,9.5,0.78364423662152,Los Angeles Chargers,31,14
+11/30/2025,Miami Dolphins,New Orleans Saints,5.0,0.6688149941618232,Miami Dolphins,21,17
+11/30/2025,New York Jets,Atlanta Falcons,-3.0,0.41686503005371406,Atlanta Falcons,27,24
+11/30/2025,Pittsburgh Steelers,Buffalo Bills,-3.0,0.40873085474251836,Buffalo Bills,7,26
+11/30/2025,Seattle Seahawks,Minnesota Vikings,12.0,0.8345318126559454,Seattle Seahawks,26,0
+11/30/2025,Tampa Bay Buccaneers,Arizona Cardinals,3.5,0.617045475261193,Tampa Bay Buccaneers,20,17
+11/30/2025,Tennessee Titans,Jacksonville Jaguars,-6.0,0.32117655761139136,Jacksonville Jaguars,3,25
+12/1/2025,Washington Commanders,Denver Broncos,-6.0,0.31414630541337135,Denver Broncos,26,27
+12/2/2025,New England Patriots,New York Giants,7.0,0.7220501380968242,New England Patriots,33,15
+12/5/2025,Detroit Lions,Dallas Cowboys,3.0,0.5959967923360385,Detroit Lions,44,30
+12/7/2025,Arizona Cardinals,Los Angeles Rams,-10.0,0.21402116054636533,Los Angeles Rams,17,45
+12/7/2025,Atlanta Falcons,Seattle Seahawks,-6.5,0.3039297438132339,Seattle Seahawks,9,37
+12/7/2025,Baltimore Ravens,Pittsburgh Steelers,5.5,0.6805298568214252,Baltimore Ravens,22,27
+12/7/2025,Buffalo Bills,Cincinnati Bengals,6.0,0.6855422471262651,Buffalo Bills,39,34
+12/7/2025,Cleveland Browns,Tennessee Titans,3.5,0.628047661830703,Cleveland Browns,29,31
+12/7/2025,Green Bay Packers,Chicago Bears,6.5,0.7036511477947999,Green Bay Packers,28,21
+12/7/2025,Jacksonville Jaguars,Indianapolis Colts,-1.5,0.4618514213879429,Indianapolis Colts,36,19
+12/7/2025,Las Vegas Raiders,Denver Broncos,-8.0,0.2667756834909703,Denver Broncos,17,24
+12/7/2025,Minnesota Vikings,Washington Commanders,-1.5,0.4624292842335623,Washington Commanders,31,0
+12/7/2025,New York Jets,Miami Dolphins,-2.5,0.4271305147978772,Miami Dolphins,10,34
+12/7/2025,Tampa Bay Buccaneers,New Orleans Saints,9.0,0.7690237538233201,Tampa Bay Buccaneers,20,24
+12/8/2025,Kansas City Chiefs,Houston Texans,3.5,0.6195908404008619,Kansas City Chiefs,10,20
+12/9/2025,Los Angeles Chargers,Philadelphia Eagles,-2.0,0.44872649330965086,Philadelphia Eagles,22,19
+12/12/2025,Tampa Bay Buccaneers,Atlanta Falcons,4.5,0.6454240444457396,Tampa Bay Buccaneers,28,29
+12/14/2025,Chicago Bears,Cleveland Browns,7.5,0.7356170419560965,Chicago Bears,31,3
+12/14/2025,Cincinnati Bengals,Baltimore Ravens,-3.0,0.40447062590910127,Baltimore Ravens,0,24
+12/14/2025,Denver Broncos,Green Bay Packers,-1.0,0.4755960670491007,Green Bay Packers,34,26
+12/14/2025,Houston Texans,Arizona Cardinals,10.5,0.8057100552119572,Houston Texans,40,20
+12/14/2025,Jacksonville Jaguars,New York Jets,14.0,0.8668171469454334,Jacksonville Jaguars,48,20
+12/14/2025,Kansas City Chiefs,Los Angeles Chargers,6.0,0.6885414109728121,Kansas City Chiefs,13,16
+12/14/2025,Los Angeles Rams,Detroit Lions,6.0,0.6851439616040563,Los Angeles Rams,41,34
+12/14/2025,New England Patriots,Buffalo Bills,-1.5,0.458879965558449,Buffalo Bills,31,35
+12/14/2025,New Orleans Saints,Carolina Panthers,-3.0,0.41450881130582856,Carolina Panthers,20,17
+12/14/2025,New York Giants,Washington Commanders,2.5,0.5883999220383861,New York Giants,21,29
+12/14/2025,Philadelphia Eagles,Las Vegas Raiders,12.5,0.8416837656830523,Philadelphia Eagles,31,0
+12/14/2025,San Francisco 49ers,Tennessee Titans,12.5,0.8400782909346584,San Francisco 49ers,37,24
+12/14/2025,Seattle Seahawks,Indianapolis Colts,14.0,0.8662689345195806,Seattle Seahawks,18,16
+12/15/2025,Dallas Cowboys,Minnesota Vikings,5.5,0.6750630129119058,Dallas Cowboys,26,34
+12/16/2025,Pittsburgh Steelers,Miami Dolphins,3.0,0.6000300125288354,Pittsburgh Steelers,28,15
+12/19/2025,Seattle Seahawks,Los Angeles Rams,1.5,0.5573105572374845,Seattle Seahawks,38,37
+12/20/2025,Chicago Bears,Green Bay Packers,1.5,0.5541055484333074,Chicago Bears,22,16
+12/20/2025,Washington Commanders,Philadelphia Eagles,-7.0,0.29085102078908104,Philadelphia Eagles,18,29
+12/21/2025,Arizona Cardinals,Atlanta Falcons,-2.5,0.41952809373147937,Atlanta Falcons,19,26
+12/21/2025,Baltimore Ravens,New England Patriots,3.0,0.5965500907284288,Baltimore Ravens,24,28
+12/21/2025,Carolina Panthers,Tampa Bay Buccaneers,-3.0,0.4146688994593346,Tampa Bay Buccaneers,23,20
+12/21/2025,Cleveland Browns,Buffalo Bills,-10.5,0.20889234061084977,Buffalo Bills,20,23
+12/21/2025,Dallas Cowboys,Los Angeles Chargers,2.0,0.565549115250087,Dallas Cowboys,17,34
+12/21/2025,Denver Broncos,Jacksonville Jaguars,3.5,0.6075491072258019,Denver Broncos,20,34
+12/21/2025,Detroit Lions,Pittsburgh Steelers,7.0,0.7091199888466385,Detroit Lions,24,29
+12/21/2025,Houston Texans,Las Vegas Raiders,14.0,0.8688925127428078,Houston Texans,23,21
+12/21/2025,New Orleans Saints,New York Jets,6.5,0.7119379340318992,New Orleans Saints,29,6
+12/21/2025,New York Giants,Minnesota Vikings,-2.5,0.4257530757350606,Minnesota Vikings,13,16
+12/21/2025,Tennessee Titans,Kansas City Chiefs,-2.5,0.4315960152892059,Kansas City Chiefs,26,9
+12/22/2025,Miami Dolphins,Cincinnati Bengals,-4.0,0.3861979232843044,Cincinnati Bengals,21,45
+12/23/2025,Indianapolis Colts,San Francisco 49ers,-5.5,0.3309899265282894,San Francisco 49ers,27,48
+12/25/2025,Minnesota Vikings,Detroit Lions,-7.5,0.28431906700216014,Detroit Lions,23,10
+12/25/2025,Washington Commanders,Dallas Cowboys,-10.0,0.2194395287364737,Dallas Cowboys,23,30
+12/26/2025,Kansas City Chiefs,Denver Broncos,-13.5,0.15707988644874804,Denver Broncos,13,20
+12/27/2025,Green Bay Packers,Baltimore Ravens,3.0,0.607569713147084,Green Bay Packers,24,41
+12/27/2025,Los Angeles Chargers,Houston Texans,1.0,0.5407666209702466,Los Angeles Chargers,16,20
+12/28/2025,Buffalo Bills,Philadelphia Eagles,1.5,0.5557165943294424,Buffalo Bills,12,13
+12/28/2025,Carolina Panthers,Seattle Seahawks,-7.0,0.2922570529500894,Seattle Seahawks,10,27
+12/28/2025,Cincinnati Bengals,Arizona Cardinals,7.5,0.7285082802344288,Cincinnati Bengals,37,14
+12/28/2025,Cleveland Browns,Pittsburgh Steelers,-3.0,0.4173076518470186,Pittsburgh Steelers,13,6
+12/28/2025,Indianapolis Colts,Jacksonville Jaguars,-5.5,0.3230954509499693,Jacksonville Jaguars,17,23
+12/28/2025,Las Vegas Raiders,New York Giants,-2.5,0.4280252723160323,New York Giants,10,34
+12/28/2025,Miami Dolphins,Tampa Bay Buccaneers,-5.5,0.3405280862848467,Tampa Bay Buccaneers,20,17
+12/28/2025,New York Jets,New England Patriots,-13.5,0.14951463107074536,New England Patriots,10,42
+12/28/2025,San Francisco 49ers,Chicago Bears,3.5,0.6148457109322037,San Francisco 49ers,42,38
+12/28/2025,Tennessee Titans,New Orleans Saints,-1.5,0.4606217195844168,New Orleans Saints,26,34
+12/30/2025,Atlanta Falcons,Los Angeles Rams,-7.5,0.27415490693025324,Los Angeles Rams,27,24
+1/3/2026,San Francisco 49ers,Seattle Seahawks,-2.5,0.42510597995735394,Seattle Seahawks,3,13
+1/3/2026,Tampa Bay Buccaneers,Carolina Panthers,3.0,0.6044549109190439,Tampa Bay Buccaneers,16,14
+1/4/2026,Atlanta Falcons,New Orleans Saints,3.5,0.6130787659242098,Atlanta Falcons,19,17
+1/4/2026,Buffalo Bills,New York Jets,8.0,0.7564221976144647,Buffalo Bills,35,8
+1/4/2026,Chicago Bears,Detroit Lions,3.5,0.6171556107897593,Chicago Bears,16,19
+1/4/2026,Cincinnati Bengals,Cleveland Browns,8.0,0.7468036652485027,Cincinnati Bengals,18,20
+1/4/2026,Denver Broncos,Los Angeles Chargers,14.5,0.8693042528255025,Denver Broncos,19,3
+1/4/2026,Houston Texans,Indianapolis Colts,11.0,0.8162503328577208,Houston Texans,38,30
+1/4/2026,Jacksonville Jaguars,Tennessee Titans,13.5,0.8569058132309524,Jacksonville Jaguars,41,7
+1/4/2026,Las Vegas Raiders,Kansas City Chiefs,-4.5,0.37010859403097124,Kansas City Chiefs,14,12
+1/4/2026,Los Angeles Rams,Arizona Cardinals,13.5,0.8568044127753559,Los Angeles Rams,37,20
+1/4/2026,Minnesota Vikings,Green Bay Packers,10.5,0.8049788754959496,Minnesota Vikings,16,3
+1/4/2026,New England Patriots,Miami Dolphins,11.5,0.82069747977969,New England Patriots,38,10
+1/4/2026,New York Giants,Dallas Cowboys,-3.5,0.3953779540666758,Dallas Cowboys,34,17
+1/4/2026,Philadelphia Eagles,Washington Commanders,4.5,0.6579547725142502,Philadelphia Eagles,17,24
+1/4/2026,Pittsburgh Steelers,Baltimore Ravens,-3.5,0.399005458217207,Baltimore Ravens,26,24
+1/10/2026,Carolina Panthers,Los Angeles Rams,-10.5,0.2215204501110323,Los Angeles Rams,31,34
+1/10/2026,Chicago Bears,Green Bay Packers,-1.0,0.5028279104933374,Chicago Bears,31,27
+1/11/2026,Jacksonville Jaguars,Buffalo Bills,1.5,0.5764254899228407,Jacksonville Jaguars,24,27
+1/11/2026,New England Patriots,Los Angeles Chargers,3.5,0.6429435153124284,New England Patriots,16,3
+1/11/2026,Philadelphia Eagles,San Francisco 49ers,6.0,0.706022448332418,Philadelphia Eagles,19,23
+1/12/2026,Pittsburgh Steelers,Houston Texans,-3.0,0.43591841369801937,Houston Texans,6,30
+1/17/2026,Denver Broncos,Buffalo Bills,1.5,0.5736695359268684,Denver Broncos,33,30
+1/17/2026,Seattle Seahawks,San Francisco 49ers,7.5,0.7468851631669371,Seattle Seahawks,41,6
+1/18/2026,Chicago Bears,Los Angeles Rams,-3.5,0.41535075744548877,Los Angeles Rams,17,20
+1/18/2026,New England Patriots,Houston Texans,3.5,0.6411918098039961,New England Patriots,28,16
+1/25/2026,Denver Broncos,New England Patriots,-4.0,0.3968373079973376,New England Patriots,7,10
+1/25/2026,Seattle Seahawks,Los Angeles Rams,2.5,0.6102812286344972,Seattle Seahawks,31,27
+2/8/2026,New England Patriots,Seattle Seahawks,-5.0,0.2844955289317252,Seattle Seahawks,13,29
